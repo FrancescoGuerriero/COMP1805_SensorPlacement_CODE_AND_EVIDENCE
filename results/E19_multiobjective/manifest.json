@@ -1,0 +1,140 @@
+{
+  "experiment": "E19: three-objective variable-cost sensor placement",
+  "scope": "Historical topology connectivity; simulated paths, weights, security roles; NO measured deployments",
+  "objectives": [
+    "max nominal weighted attack-path coverage",
+    "max worst single-sensor-failure coverage",
+    "min number of sensors (hypothetical equal unit cost)"
+  ],
+  "algorithm_note": "Elitist, nondominated-sorting, crowding-distance NSGA-II-style variable-length bit mask with feasible repair; maintains an all-evaluations Pareto archive",
+  "reference_note": "Exhaustive enumeration for each topology and each sensor count from 1 through max_sensors; references NOT equal-budget competitors",
+  "hypervolume_note": "Exact 3-D normalized dominated volume with 2-D rectangular-union slices per integer sensor-cost level; reference (0 nominal,0 robust,0 cost utility)",
+  "fitness_budget_note": "One candidate evaluation computes normal and all k single-sensor-failure coverages; coverage_subcalculations also recorded because candidate cost varies with k",
+  "scenario_topologies": [
+    {
+      "topology": "Aarnet",
+      "nodes": 19,
+      "edges": 24,
+      "eligible": 13,
+      "simulated_candidate_paths": 92,
+      "source_file": "data/topologies/Aarnet_derived.json",
+      "source_sha256": "7565347aa871ec65f4e76c5392002e893d5f7f005c0062548f60f8aa7f4562ac",
+      "entries": [
+        "0",
+        "5",
+        "11"
+      ],
+      "targets": [
+        "9",
+        "18",
+        "6"
+      ],
+      "oracle_evaluations": 377,
+      "oracle_coverage_subcalculations": 1404,
+      "oracle_points": 3,
+      "oracle_hypervolume": 0.353689419894325
+    },
+    {
+      "topology": "Geant2012",
+      "nodes": 40,
+      "edges": 61,
+      "eligible": 34,
+      "simulated_candidate_paths": 108,
+      "source_file": "data/topologies/Geant2012_derived.json",
+      "source_sha256": "bf2e50d416e9a369ecdcc8c474fb3ae1500e7565f520036b18a52f9661eb93d7",
+      "entries": [
+        "34",
+        "32",
+        "24"
+      ],
+      "targets": [
+        "14",
+        "31",
+        "15"
+      ],
+      "oracle_evaluations": 6579,
+      "oracle_coverage_subcalculations": 25687,
+      "oracle_points": 3,
+      "oracle_hypervolume": 0.3493501692153311
+    },
+    {
+      "topology": "Garr201201",
+      "nodes": 61,
+      "edges": 75,
+      "eligible": 55,
+      "simulated_candidate_paths": 108,
+      "source_file": "data/topologies/Garr201201_derived.json",
+      "source_sha256": "2234d2497b2901ea4d4ecd6e5c8cfe4453d8d00406cf2eb24cae57b9d6df53eb",
+      "entries": [
+        "0",
+        "51",
+        "1"
+      ],
+      "targets": [
+        "48",
+        "22",
+        "45"
+      ],
+      "oracle_evaluations": 27775,
+      "oracle_coverage_subcalculations": 109505,
+      "oracle_points": 7,
+      "oracle_hypervolume": 0.4408412737021541
+    }
+  ],
+  "max_sensors": 3,
+  "paths_per_pair": 12,
+  "runs_per_group": 30,
+  "seeds": [
+    51900,
+    51901,
+    51902,
+    51903,
+    51904,
+    51905,
+    51906,
+    51907,
+    51908,
+    51909,
+    51910,
+    51911,
+    51912,
+    51913,
+    51914,
+    51915,
+    51916,
+    51917,
+    51918,
+    51919,
+    51920,
+    51921,
+    51922,
+    51923,
+    51924,
+    51925,
+    51926,
+    51927,
+    51928,
+    51929
+  ],
+  "budgets": [
+    100,
+    400
+  ],
+  "population_size": 20,
+  "bootstrap": 2000,
+  "stochastic_runs": 360,
+  "stochastic_candidate_evaluations": 90000,
+  "stochastic_coverage_subcalculations": 283543,
+  "exact_candidate_evaluations": 34731,
+  "outputs_sha256": {
+    "greedy_placements.csv": "eef674971dc7d41e3f0af7fafc4f7b6c7d005b010eadc28f1b2384a9b4216478",
+    "observed_fronts.csv": "ccbfe1af1e884179f3e7f4a7a25052d65b0b4d025f66c677c7763aa6a8ea4f91",
+    "oracle_front.csv": "091703ae653e856016bd424183af4153dcbaff771858b41854d17dc6e4000372",
+    "oracle_summary.csv": "d80b07d2f56a4c5b2ba50a55a1d2b892a66a3a078edc717d2d5e1a88357c613b",
+    "paired_bootstrap.csv": "8cce8b6c403033fa5cc48d4e5d09727757e0b14ab3f21e7d747008aab1da176e",
+    "runs.csv": "3a974e7ba8c341e87863de1f59e41bf9d223cf632cd7f64f10d607d25ff7cc9b",
+    "summary.csv": "6dccada82597f885fdbcb7f3dd335ab23d529f150162d83e48959f6b34f9f88d"
+  },
+  "statistical_note": "Paired bootstrap on identical pseudorandom seed identifiers, no multiple-comparison adjustment; an exploratory computational benchmark, not independent real-world replication",
+  "physical_validation": false
+}

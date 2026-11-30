@@ -1,0 +1,20 @@
+{
+  "stage": "E18 exploratory uncertainty synthesis of previously recorded E15",
+  "source_sha256": {
+    "runs.csv": "546accd9fd12da390fac56ce0d63797ceff9dc1684433e9c2b0ed2997ba10170",
+    "summary.csv": "f14020e3756a5b8d1b764935775b330f267d0611334452ad82bf019a25bd91e7",
+    "deterministic_references.csv": "ea28bf1ac132c71ce7e67230061f9e477e75dc48a55554917d679a2544357992",
+    "manifest.json": "a23c1d990ed032f91e0ecc7355e8c87ca2c20a081ceac78c3b53ca505ea53ab3"
+  },
+  "group_count": 27,
+  "total_input_runs": 1215,
+  "comparison_rows": 216,
+  "seed_pairing": "within each topology/k/path-cap group",
+  "bootstrap_repetitions": 4000,
+  "bootstrap_seed": 180518,
+  "bootstrap_confidence_level": 0.95,
+  "inference_note": "Exploratory percentile intervals; not corrected for multiple comparisons; same graph/simulated scenarios reused. Common seeds do not provide independent topology samples.",
+  "deterministic_note": "Greedy results are constants, not repeated random runs; their original objective evaluation costs are reported separately.",
+  "detector_note": "No CIC-IDS2017 labels or IDS effectiveness data used in E18.",
+  "e17_note": "Actual E17 audit must be run locally against user-generated E16 results; no E17 empirical outcomes inferred here."
+}

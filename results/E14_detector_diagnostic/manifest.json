@@ -1,0 +1,151 @@
+{
+  "experiment": "E14 threshold sensitivity diagnostic",
+  "status": "measured_only_if_original_CIC_CSVs_supplied",
+  "dataset": "CIC-IDS2017",
+  "train_file": "C:\\Users\\Francesco\\CourseWorks\\COMP1805\\COMP1805_SensorPlacement\\data\\cicids2017\\MachineLearningCSV\\MachineLearningCVE\\Monday-WorkingHours.pcap_ISCX.csv",
+  "test_file": "C:\\Users\\Francesco\\CourseWorks\\COMP1805\\COMP1805_SensorPlacement\\data\\cicids2017\\MachineLearningCSV\\MachineLearningCVE\\Tuesday-WorkingHours.pcap_ISCX.csv",
+  "train_sha256": "852c4beb34eda186f32561fa79df7a0747e92e1a6535b01270820dd9ffe17f34",
+  "test_sha256": "52b8692ae8c7d2ed04671fe2b98335693c0a92c7ab157d8c8b534d6523080851",
+  "model": "IsolationForest(n_estimators=100, contamination=auto)",
+  "fit_on": "Monday benign subset only",
+  "calibration_on": "held-out Monday benign subset only",
+  "test_on": "all Tuesday benign and attack rows; no refitting or threshold selection using Tuesday labels",
+  "data_partition_note": "Monday benign train and calibration / independent Tuesday test day; Tuesday rows reused across diagnostic thresholds; exploratory comparative display",
+  "seed": 1805,
+  "monday_rows": 529918,
+  "fit_rows": 22500,
+  "calibration_rows": 7500,
+  "test_rows": 445909,
+  "features": [
+    "Destination Port",
+    "Flow Duration",
+    "Total Fwd Packets",
+    "Total Backward Packets",
+    "Total Length of Fwd Packets",
+    "Total Length of Bwd Packets",
+    "Fwd Packet Length Mean",
+    "Bwd Packet Length Mean",
+    "Flow Bytes/s",
+    "Flow Packets/s",
+    "SYN Flag Count",
+    "ACK Flag Count",
+    "Packet Length Mean",
+    "Average Packet Size",
+    "Down/Up Ratio",
+    "Active Mean",
+    "Idle Mean"
+  ],
+  "requested_monday_fpr_levels": [
+    0.01,
+    0.025,
+    0.05,
+    0.1,
+    0.2,
+    0.3
+  ],
+  "tuesday_test_roc_auc": 0.7068945846372583,
+  "tuesday_anomaly_scores_by_label": {
+    "BENIGN": {
+      "count": 432074,
+      "mean": 0.10297014107607393,
+      "q05": -0.06864513504015007,
+      "median": 0.13030537246906848,
+      "q95": 0.17061285254851516
+    },
+    "ATTACK": {
+      "count": 13835,
+      "mean": 0.07529224269158473,
+      "q05": 0.02352169270491483,
+      "median": 0.0860727980848004,
+      "q95": 0.13172670202161457
+    }
+  },
+  "tuesday_labels": {
+    "BENIGN": 432074,
+    "FTP-Patator": 7938,
+    "SSH-Patator": 5897
+  },
+  "results": [
+    {
+      "monday_target_fpr": 0.01,
+      "monday_threshold": -0.17764743591815063,
+      "tuesday_attack_recall": 0.0,
+      "tuesday_false_positive_rate": 0.011484143919791518,
+      "tuesday_precision": 0.0,
+      "tuesday_f1": 0.0,
+      "tp": 0,
+      "fp": 4962,
+      "tn": 427112,
+      "fn": 13835,
+      "tuesday_test_flows": 445909
+    },
+    {
+      "monday_target_fpr": 0.025,
+      "monday_threshold": -0.09988244881857715,
+      "tuesday_attack_recall": 0.0,
+      "tuesday_false_positive_rate": 0.03366090067905035,
+      "tuesday_precision": 0.0,
+      "tuesday_f1": 0.0,
+      "tp": 0,
+      "fp": 14544,
+      "tn": 417530,
+      "fn": 13835,
+      "tuesday_test_flows": 445909
+    },
+    {
+      "monday_target_fpr": 0.05,
+      "monday_threshold": -0.04507186671425558,
+      "tuesday_attack_recall": 0.007300325262016624,
+      "tuesday_false_positive_rate": 0.06310724551812884,
+      "tuesday_precision": 0.0036904413914060218,
+      "tuesday_f1": 0.004902555639152488,
+      "tp": 101,
+      "fp": 27267,
+      "tn": 404807,
+      "fn": 13734,
+      "tuesday_test_flows": 445909
+    },
+    {
+      "monday_target_fpr": 0.1,
+      "monday_threshold": 0.009052541826526006,
+      "tuesday_attack_recall": 0.013444163353812794,
+      "tuesday_false_positive_rate": 0.10492878534695446,
+      "tuesday_precision": 0.00408584671484744,
+      "tuesday_f1": 0.00626705751541494,
+      "tp": 186,
+      "fp": 45337,
+      "tn": 386737,
+      "fn": 13649,
+      "tuesday_test_flows": 445909
+    },
+    {
+      "monday_target_fpr": 0.2,
+      "monday_threshold": 0.04535323711856003,
+      "tuesday_attack_recall": 0.2955547524394651,
+      "tuesday_false_positive_rate": 0.1865837796303411,
+      "tuesday_precision": 0.04827227974075342,
+      "tuesday_f1": 0.08298999411418481,
+      "tp": 4089,
+      "fp": 80618,
+      "tn": 351456,
+      "fn": 9746,
+      "tuesday_test_flows": 445909
+    },
+    {
+      "monday_target_fpr": 0.3,
+      "monday_threshold": 0.07753165339290913,
+      "tuesday_attack_recall": 0.49909649439826526,
+      "tuesday_false_positive_rate": 0.27769548734707483,
+      "tuesday_precision": 0.054417211758215775,
+      "tuesday_f1": 0.09813465979747735,
+      "tp": 6905,
+      "fp": 119985,
+      "tn": 312089,
+      "fn": 6930,
+      "tuesday_test_flows": 445909
+    }
+  ],
+  "interpretation": "Threshold sensitivity is descriptive. Do not select a best threshold using Tuesday labels and then report its Tuesday score as independent validation. A new held-out day is needed for confirmatory evaluation.",
+  "not_sensor_placement_validation": true,
+  "created_utc": "2026-11-18T14:29:22.123850+00:00"
+}

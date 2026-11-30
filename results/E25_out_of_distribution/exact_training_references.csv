@@ -1,0 +1,10 @@
+topology,mode,best_training_score,sensors,exact_placements
+Nsfnet,r0,0.7958056506123004,11;6,21
+Nsfnet,r1,0.6431789852755502,11;6,21
+Nsfnet,nominal,0.9250791901941882,11;6,21
+Canerie,r0,0.7437617923633302,17;3,325
+Canerie,r1,0.5833384016113696,5;7,325
+Canerie,nominal,0.805949772809809,17;3,325
+Janetbackbone,r0,1.0,12;13,253
+Janetbackbone,r1,1.0,12;13,253
+Janetbackbone,nominal,1.0,12;13,253

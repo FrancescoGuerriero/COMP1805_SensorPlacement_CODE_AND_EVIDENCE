@@ -1,0 +1,27 @@
+{
+  "name": "Abilene",
+  "source_network_date": "2005_02",
+  "source": "Internet Topology Zoo (Knight et al., 2011)",
+  "source_file": "https://raw.githubusercontent.com/mroughan/InternetTopologyZoo/main/graphml/Abilene.graphml",
+  "license": "CC BY 4.0",
+  "transformation": "Node labels, coordinates and undirected links transcribed to compact JSON; no security observations included.",
+  "nodes": [
+    {"id":"0","label":"New York","lat":40.71427,"lon":-74.00597},
+    {"id":"1","label":"Chicago","lat":41.85003,"lon":-87.65005},
+    {"id":"2","label":"Washington DC","lat":38.89511,"lon":-77.03637},
+    {"id":"3","label":"Seattle","lat":47.60621,"lon":-122.33207},
+    {"id":"4","label":"Sunnyvale","lat":37.36883,"lon":-122.03635},
+    {"id":"5","label":"Los Angeles","lat":34.05223,"lon":-118.24368},
+    {"id":"6","label":"Denver","lat":39.73915,"lon":-104.98470},
+    {"id":"7","label":"Kansas City","lat":39.11417,"lon":-94.62746},
+    {"id":"8","label":"Houston","lat":29.76328,"lon":-95.36327},
+    {"id":"9","label":"Atlanta","lat":33.74900,"lon":-84.38798},
+    {"id":"10","label":"Indianapolis","lat":39.76838,"lon":-86.15804}
+  ],
+  "edges": [
+    ["0","1"], ["0","2"], ["1","10"], ["2","9"],
+    ["3","4"], ["3","6"], ["4","5"], ["4","6"],
+    ["5","8"], ["6","7"], ["7","8"], ["7","10"],
+    ["8","9"], ["9","10"]
+  ]
+}

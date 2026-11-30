@@ -1,0 +1,68 @@
+{
+  "study": "E06 budget sensitivity on fixed scenario",
+  "topology": "/mnt/data/comp1805_e06_build/COMP1805_SensorPlacement/data/topologies/Abilene_derived.json",
+  "entries": [
+    "3",
+    "0"
+  ],
+  "targets": [
+    "9",
+    "8"
+  ],
+  "sensor_budget": 2,
+  "feasible_configurations": 21,
+  "evaluation_budgets": [
+    8,
+    13,
+    20,
+    40,
+    100,
+    400
+  ],
+  "population_size": 8,
+  "swarm_size": 8,
+  "runs_per_budget": 30,
+  "seed_list": [
+    1805,
+    1806,
+    1807,
+    1808,
+    1809,
+    1810,
+    1811,
+    1812,
+    1813,
+    1814,
+    1815,
+    1816,
+    1817,
+    1818,
+    1819,
+    1820,
+    1821,
+    1822,
+    1823,
+    1824,
+    1825,
+    1826,
+    1827,
+    1828,
+    1829,
+    1830,
+    1831,
+    1832,
+    1833,
+    1834
+  ],
+  "ga_crossover_rate": 0.8,
+  "ga_mutation_rate": 0.14285714285714285,
+  "ga_elite_count": 2,
+  "greedy_coverage": 0.7037723049248054,
+  "exact_optimum_coverage": 0.7037723049248054,
+  "notes": [
+    "Data provide real topology links, but attack paths and weights are simulated.",
+    "Small Abilene feasible search space saturates at high evaluation budgets.",
+    "Stochastic methods have equal objective-evaluation budgets and identical scenarios.",
+    "The deterministic greedy baseline uses a different, explicitly reported evaluation count."
+  ]
+}

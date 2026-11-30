@@ -1,0 +1,61 @@
+{
+  "experiment": "E23 minimax and hypothetical failure probability sensitivity",
+  "methods": [
+    "GA_minimax",
+    "BPSO_minimax",
+    "random_minimax",
+    "GA_weighted_uniform",
+    "BPSO_weighted_uniform",
+    "GA_weighted_bridge_focus",
+    "GA_weighted_high_usage_focus",
+    "GA_nominal_costmatched"
+  ],
+  "runs_per_method_topology": 15,
+  "candidate_budget": 100,
+  "population": 20,
+  "seed_start": 92300,
+  "event_seed": 72200,
+  "paths_per_pair": 12,
+  "bootstrap": 1000,
+  "oracle_limit": 5000,
+  "training_event_split": "Reuse E22 (nominal,3 high-use link outages,2 bridges)",
+  "heldout_event_split": "Reuse E22 (3 uniform cuts,2 route shifts,2 dual cuts,1 cascade)",
+  "event_probabilities": "hypothetical; no observed frequencies; predeclared event category multipliers",
+  "cost_note": "Risk candidates cost six scenario coverage calls; nominal baseline uses 6x objective candidates. Exact training references are offline, not counted in heuristic budget.",
+  "physical_network_measurements": false,
+  "topologies": [
+    {
+      "topology": "Aarnet",
+      "source_sha256": "7565347aa871ec65f4e76c5392002e893d5f7f005c0062548f60f8aa7f4562ac",
+      "eligible": 13,
+      "sensors": 3,
+      "exact_cases": 286
+    },
+    {
+      "topology": "Geant2012",
+      "source_sha256": "bf2e50d416e9a369ecdcc8c474fb3ae1500e7565f520036b18a52f9661eb93d7",
+      "eligible": 34,
+      "sensors": 2,
+      "exact_cases": 561
+    },
+    {
+      "topology": "Garr201201",
+      "source_sha256": "2234d2497b2901ea4d4ecd6e5c8cfe4453d8d00406cf2eb24cae57b9d6df53eb",
+      "eligible": 55,
+      "sensors": 2,
+      "exact_cases": 1485
+    }
+  ],
+  "run_count": 360,
+  "raw_optimization_scenario_calls": 216000,
+  "oracle_training_scenario_calls": 13992,
+  "files_sha256": {
+    "runs.csv": "96da24a819325b8cd38195476787a2c536e26f0b07b57f6b415f89c99b030867",
+    "summary.csv": "4566b034d17b827a32a60f06e7de8dc1961da9c4af7e18180634ced044f2e0a2",
+    "assumed_probabilities.csv": "07cf02d8ecdc4d58451374f67a47e52a3354bd38621fbbc94e6daab3d808619d",
+    "event_catalogue.csv": "13c4e538df837b312cdbf2bcdf58aefd6bb5ee08dce8edb271c893b0aa850043",
+    "exact_training_references.csv": "7c883293736aac6f88346c15f44aa5c481753ef30e4d83514513d31f77c5f8ba",
+    "paired_bootstrap.csv": "2344bdc0431d2c02e10b53f3d3ce52fef9837dcde77d5e5a0529bd48747e231b",
+    "probability_sensitivity.png": "69a23bd89ec2b94a76c6960c3b65c62764e693b7620cdfbcd13170b0c99e9257"
+  }
+}

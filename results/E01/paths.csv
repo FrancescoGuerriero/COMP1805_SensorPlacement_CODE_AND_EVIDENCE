@@ -1,0 +1,24 @@
+path_id,entry,target,nodes,hops,hypothetical_weight
+1,New York,Houston,New York -> Washington DC -> Atlanta -> Houston,3,0.092592592593
+2,New York,Houston,New York -> Chicago -> Indianapolis -> Kansas City -> Houston,4,0.046296296296
+3,New York,Houston,New York -> Chicago -> Indianapolis -> Atlanta -> Houston,4,0.046296296296
+4,New York,Houston,New York -> Washington DC -> Atlanta -> Indianapolis -> Kansas City -> Houston,5,0.030864197531
+5,New York,Houston,New York -> Chicago -> Indianapolis -> Kansas City -> Denver -> Sunnyvale -> Los Angeles -> Houston,7,0.018518518519
+6,New York,Houston,New York -> Washington DC -> Atlanta -> Indianapolis -> Kansas City -> Denver -> Sunnyvale -> Los Angeles -> Houston,8,0.015432098765
+7,New York,Atlanta,New York -> Washington DC -> Atlanta,2,0.123893805310
+8,New York,Atlanta,New York -> Chicago -> Indianapolis -> Atlanta,3,0.061946902655
+9,New York,Atlanta,New York -> Chicago -> Indianapolis -> Kansas City -> Houston -> Atlanta,5,0.030973451327
+10,New York,Atlanta,New York -> Chicago -> Indianapolis -> Kansas City -> Denver -> Sunnyvale -> Los Angeles -> Houston -> Atlanta,8,0.017699115044
+11,New York,Atlanta,New York -> Chicago -> Indianapolis -> Kansas City -> Denver -> Seattle -> Sunnyvale -> Los Angeles -> Houston -> Atlanta,9,0.015486725664
+12,Seattle,Houston,Seattle -> Sunnyvale -> Los Angeles -> Houston,3,0.069767441860
+13,Seattle,Houston,Seattle -> Denver -> Kansas City -> Houston,3,0.069767441860
+14,Seattle,Houston,Seattle -> Sunnyvale -> Denver -> Kansas City -> Houston,4,0.034883720930
+15,Seattle,Houston,Seattle -> Denver -> Sunnyvale -> Los Angeles -> Houston,4,0.034883720930
+16,Seattle,Houston,Seattle -> Denver -> Kansas City -> Indianapolis -> Atlanta -> Houston,5,0.023255813953
+17,Seattle,Houston,Seattle -> Sunnyvale -> Denver -> Kansas City -> Indianapolis -> Atlanta -> Houston,6,0.017441860465
+18,Seattle,Atlanta,Seattle -> Sunnyvale -> Los Angeles -> Houston -> Atlanta,4,0.055555555556
+19,Seattle,Atlanta,Seattle -> Denver -> Kansas City -> Houston -> Atlanta,4,0.055555555556
+20,Seattle,Atlanta,Seattle -> Denver -> Kansas City -> Indianapolis -> Atlanta,4,0.055555555556
+21,Seattle,Atlanta,Seattle -> Sunnyvale -> Denver -> Kansas City -> Houston -> Atlanta,5,0.027777777778
+22,Seattle,Atlanta,Seattle -> Denver -> Sunnyvale -> Los Angeles -> Houston -> Atlanta,5,0.027777777778
+23,Seattle,Atlanta,Seattle -> Sunnyvale -> Denver -> Kansas City -> Indianapolis -> Atlanta,5,0.027777777778

@@ -1,0 +1,4 @@
+topology,placements_exhaustively_checked,eligible_locations,sensors,train_risk_oracle,holdout_risk_oracle_RETROSPECTIVE,train_oracle_sensors,holdout_oracle_sensors_RETROSPECTIVE,nominal_oracle_coverage,greedy_risk_score,greedy_risk_candidate_evals,greedy_risk_raw_scenario_evals,greedy_nominal_coverage,greedy_nominal_evals
+Aarnet,286,13,3,0.6935260708687228,0.5224820471176674,13;16;4,13;16;4,0.8961242197574392,0.6935260708687228,36,216,0.8961242197574392,36
+Geant2012,561,34,2,0.9087095115306973,0.7276290203506813,4;9,4;9,0.9102835856047714,0.9087095115306973,67,402,0.9102835856047714,67
+Garr201201,1485,55,2,0.7702570439440428,0.6861910609202981,49;55,49;55,0.9449262585007505,0.7702570439440428,109,654,0.9449262585007505,109

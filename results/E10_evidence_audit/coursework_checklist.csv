@@ -1,0 +1,17 @@
+criterion,status_in_archive,evidence,student_next_action
+Problem understanding,Partial,src/sensorplacement/scenario.py; docs/E07_Larger_Topology_Experiment_Guide.md,Write your own formal problem explanation and modelling justification
+Relevant literature,Partial,ATTRIBUTION.md; docs/E05_BPSO_Experiment_Guide.md,"Read primary BPSO, GA, sensor-placement and graph-coverage papers; verify Harvard citations"
+Literature summary,Missing,No independent critical literature matrix in archive,Write own concise paper comparisons and limitations
+Code runs,Technical evidence,tests/; results/E01–E09/,Run tests and scripts in your actual Git Bash environment and capture evidence
+Parameter understanding,Partial,src/sensorplacement/bpso.py; ga.py; docs/E08_Parameter_Sensitivity_Experiment_Guide.md,"Explain inertia, cognitive/social terms, crossover, mutation, population and repair"
+Parameter adjustment/tuning,Technical evidence,results/E08_parameter_sensitivity/; results/E09_seed_robustness/,Explain exploratory tuning vs confirmation on unused seeds
+Quality of results,Technical evidence,results/E07_larger_topologies/; E09_seed_robustness/; E10_evidence_audit/,"Report mean, SD, budget and exact/greedy benchmarks accurately"
+Advanced feature,Technical evidence,src/sensorplacement/robustness.py; results/E09_seed_robustness/,"Explain single-sensor failure as post-hoc evaluation, not optimised robustness"
+Critical review,Missing,E10 guide questions and documented model limitations,"Write independent causal analysis and failure cases, not unearned performance claims"
+Useful visualisations,Technical evidence,results/E07_larger_topologies/; E08_parameter_sensitivity/; E09_seed_robustness/,Select limited scientifically relevant figures and verify labels
+Harvard references,Partial,ATTRIBUTION.md; project reading notes,Verify all journal/conference source metadata and references
+LaTeX paper <= approx 1800 words including refs,Missing,coursework_template(1).pdf separately supplied,Produce the assessed report in own words and compile selectable-text PDF
+AI-use reflection 100-150 words before refs,Missing,Coursework brief,"Write authentic reflection about preparation, edits and independent verification"
+Weekly wiki (~150 words each),Not evidenced,No weekly wiki export in this archive,Review Moodle wiki history and create/source relevant graphs where missing
+3-5 minute video,Missing,No video file in archive,"Record own walkthrough of problem, method, evidence, limitations"
+Submission integrity,Needs check,Current zip does not contain local git history or Moodle state,"Check Moodle format, upload size, deadline and actual final files"

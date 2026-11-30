@@ -1,0 +1,188 @@
+{
+  "name": "Aarnet",
+  "source": "https://github.com/mroughan/InternetTopologyZoo/blob/main/graphml/Aarnet.graphml",
+  "upstream_github_blob_sha": "eae22a33e22e504c327a9710fc0325ae0f577b65",
+  "source_type": "Internet Topology Zoo, historic operator connectivity",
+  "transformation": "GraphML node IDs, labels, edges retained as undirected simple graph; parallel links collapsed; unsupported attributes omitted",
+  "original_node_count": 19,
+  "original_edge_records": 24,
+  "component_sizes": [
+    19
+  ],
+  "nodes": [
+    {
+      "id": "0",
+      "label": "Sydney1"
+    },
+    {
+      "id": "1",
+      "label": "Brisbane2"
+    },
+    {
+      "id": "2",
+      "label": "Canberra1"
+    },
+    {
+      "id": "3",
+      "label": "Sydney2"
+    },
+    {
+      "id": "4",
+      "label": "Townsville"
+    },
+    {
+      "id": "5",
+      "label": "Cairns"
+    },
+    {
+      "id": "6",
+      "label": "Brisbane1"
+    },
+    {
+      "id": "7",
+      "label": "Rockhampton"
+    },
+    {
+      "id": "8",
+      "label": "Armidale"
+    },
+    {
+      "id": "9",
+      "label": "Hobart"
+    },
+    {
+      "id": "10",
+      "label": "Canberra2"
+    },
+    {
+      "id": "11",
+      "label": "Perth1"
+    },
+    {
+      "id": "12",
+      "label": "Perth2"
+    },
+    {
+      "id": "13",
+      "label": "Adelaide1"
+    },
+    {
+      "id": "14",
+      "label": "Adelaide2"
+    },
+    {
+      "id": "15",
+      "label": "Melbourne1"
+    },
+    {
+      "id": "16",
+      "label": "Melbourne2"
+    },
+    {
+      "id": "17",
+      "label": "Alice Springs"
+    },
+    {
+      "id": "18",
+      "label": "Darwin"
+    }
+  ],
+  "edges": [
+    [
+      "0",
+      "3"
+    ],
+    [
+      "0",
+      "6"
+    ],
+    [
+      "0",
+      "10"
+    ],
+    [
+      "1",
+      "3"
+    ],
+    [
+      "1",
+      "6"
+    ],
+    [
+      "2",
+      "10"
+    ],
+    [
+      "2",
+      "15"
+    ],
+    [
+      "3",
+      "8"
+    ],
+    [
+      "3",
+      "16"
+    ],
+    [
+      "4",
+      "5"
+    ],
+    [
+      "4",
+      "7"
+    ],
+    [
+      "6",
+      "7"
+    ],
+    [
+      "9",
+      "15"
+    ],
+    [
+      "9",
+      "16"
+    ],
+    [
+      "11",
+      "12"
+    ],
+    [
+      "11",
+      "13"
+    ],
+    [
+      "12",
+      "14"
+    ],
+    [
+      "13",
+      "14"
+    ],
+    [
+      "13",
+      "15"
+    ],
+    [
+      "13",
+      "18"
+    ],
+    [
+      "14",
+      "16"
+    ],
+    [
+      "14",
+      "17"
+    ],
+    [
+      "15",
+      "16"
+    ],
+    [
+      "17",
+      "18"
+    ]
+  ]
+}

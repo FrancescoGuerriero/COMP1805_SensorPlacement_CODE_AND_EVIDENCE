@@ -1,0 +1,143 @@
+{
+  "experiment_id": "E16_supervised_day_split_CIC_IDS2017",
+  "dataset": "CIC-IDS2017",
+  "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html",
+  "source_authenticity": "user-supplied CSVs; local hashes prove consistency, not institutional authenticity",
+  "model": "RandomForestClassifier(100 estimators, max_depth=18, min_samples_leaf=3, balanced_subsample)",
+  "algorithm_fitted_on": "Tuesday and Wednesday labelled flows only",
+  "calibration_on": "Thursday benign flows only, using predeclared target FPR",
+  "final_evaluation_on": "all original Friday labelled flows; no model fitting or threshold selection on Friday",
+  "training_uses_originally_analyzed_Tuesday": true,
+  "test_day_not_previously_used_in_E12_E14": "Friday",
+  "warning": "Friday has different attack families from training days; do not infer general deployment performance or unseen future threats",
+  "train_source_rows_by_class": {
+    "Tuesday-WorkingHours.pcap_ISCX.csv": {
+      "BENIGN": 432074,
+      "ATTACK": 13835
+    },
+    "Wednesday-workingHours.pcap_ISCX.csv": {
+      "BENIGN": 440031,
+      "ATTACK": 252672
+    }
+  },
+  "feature_names": [
+    "Destination Port",
+    "Flow Duration",
+    "Total Fwd Packets",
+    "Total Backward Packets",
+    "Total Length of Fwd Packets",
+    "Total Length of Bwd Packets",
+    "Fwd Packet Length Mean",
+    "Bwd Packet Length Mean",
+    "Flow Bytes/s",
+    "Flow Packets/s",
+    "SYN Flag Count",
+    "ACK Flag Count",
+    "Packet Length Mean",
+    "Average Packet Size",
+    "Down/Up Ratio",
+    "Active Mean",
+    "Idle Mean"
+  ],
+  "per_class_training_sample_per_file": 15000,
+  "training_rows": 58835,
+  "seed": 161805,
+  "target_calibration_fpr": 0.05,
+  "observed_validation_benign_count": 456752,
+  "threshold": 0.08473278233429632,
+  "source_sha256": {
+    "C:\\Users\\Francesco\\CourseWorks\\COMP1805\\COMP1805_SensorPlacement\\data\\cicids2017\\MachineLearningCSV\\MachineLearningCVE\\Tuesday-WorkingHours.pcap_ISCX.csv": "52b8692ae8c7d2ed04671fe2b98335693c0a92c7ab157d8c8b534d6523080851",
+    "C:\\Users\\Francesco\\CourseWorks\\COMP1805\\COMP1805_SensorPlacement\\data\\cicids2017\\MachineLearningCSV\\MachineLearningCVE\\Wednesday-workingHours.pcap_ISCX.csv": "893c27dc968bf7a8adef1689f90be55ca4a4dc3088fb63d6ff247ac56856df2a",
+    "C:\\Users\\Francesco\\CourseWorks\\COMP1805\\COMP1805_SensorPlacement\\data\\cicids2017\\MachineLearningCSV\\MachineLearningCVE\\Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv": "d67066211fb1689c78406f1506f4c44704ecb92088353d5c96d96d6474eb819d",
+    "C:\\Users\\Francesco\\CourseWorks\\COMP1805\\COMP1805_SensorPlacement\\data\\cicids2017\\MachineLearningCSV\\MachineLearningCVE\\Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv": "6bcda3857c2504676034e3ea57762d38393cc734cb377a726bd5cb153961b1b5",
+    "C:\\Users\\Francesco\\CourseWorks\\COMP1805\\COMP1805_SensorPlacement\\data\\cicids2017\\MachineLearningCSV\\MachineLearningCVE\\Friday-WorkingHours-Morning.pcap_ISCX.csv": "53a41c24d570ea83b7ac55b2e94df94e7a8216aeb80a2af0246b6bc8bb543000",
+    "C:\\Users\\Francesco\\CourseWorks\\COMP1805\\COMP1805_SensorPlacement\\data\\cicids2017\\MachineLearningCSV\\MachineLearningCVE\\Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv": "ca1824c51bfbb7b3c72290a11be04366ba8815878c6a1cc5c44cb1cee269e99b",
+    "C:\\Users\\Francesco\\CourseWorks\\COMP1805\\COMP1805_SensorPlacement\\data\\cicids2017\\MachineLearningCSV\\MachineLearningCVE\\Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv": "6ff1580f5f81c0ae28a26f7631721018577f5f7c5e0feac28b795fcfe7b411ee"
+  },
+  "source_files_by_partition": {
+    "training": [
+      "C:\\Users\\Francesco\\CourseWorks\\COMP1805\\COMP1805_SensorPlacement\\data\\cicids2017\\MachineLearningCSV\\MachineLearningCVE\\Tuesday-WorkingHours.pcap_ISCX.csv",
+      "C:\\Users\\Francesco\\CourseWorks\\COMP1805\\COMP1805_SensorPlacement\\data\\cicids2017\\MachineLearningCSV\\MachineLearningCVE\\Wednesday-workingHours.pcap_ISCX.csv"
+    ],
+    "validation": [
+      "C:\\Users\\Francesco\\CourseWorks\\COMP1805\\COMP1805_SensorPlacement\\data\\cicids2017\\MachineLearningCSV\\MachineLearningCVE\\Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+      "C:\\Users\\Francesco\\CourseWorks\\COMP1805\\COMP1805_SensorPlacement\\data\\cicids2017\\MachineLearningCSV\\MachineLearningCVE\\Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv"
+    ],
+    "test": [
+      "C:\\Users\\Francesco\\CourseWorks\\COMP1805\\COMP1805_SensorPlacement\\data\\cicids2017\\MachineLearningCSV\\MachineLearningCVE\\Friday-WorkingHours-Morning.pcap_ISCX.csv",
+      "C:\\Users\\Francesco\\CourseWorks\\COMP1805\\COMP1805_SensorPlacement\\data\\cicids2017\\MachineLearningCSV\\MachineLearningCVE\\Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+      "C:\\Users\\Francesco\\CourseWorks\\COMP1805\\COMP1805_SensorPlacement\\data\\cicids2017\\MachineLearningCSV\\MachineLearningCVE\\Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv"
+    ]
+  },
+  "model_sha256": "7d9b2f78cdae2939e9c3a671c73556f82f5914f6a1c5dee040aaa7701fa253bb",
+  "validation_metrics": {
+    "observations": 458968,
+    "attack_flows": 2216,
+    "benign_flows": 456752,
+    "true_positives": 274,
+    "false_positives": 22480,
+    "true_negatives": 434272,
+    "false_negatives": 1942,
+    "accuracy": 0.9467893186453086,
+    "balanced_accuracy": 0.5372145643911826,
+    "precision": 0.012041838797574053,
+    "attack_recall": 0.12364620938628158,
+    "f1": 0.021946335602723268,
+    "false_positive_rate": 0.04921708060391635,
+    "roc_auc": 0.7737971868333481,
+    "average_precision": 0.01415201935834972,
+    "threshold": 0.08473278233429632
+  },
+  "friday_test_metrics": {
+    "observations": 703245,
+    "attack_flows": 288923,
+    "benign_flows": 414322,
+    "true_positives": 133739,
+    "false_positives": 12940,
+    "true_negatives": 401382,
+    "false_negatives": 155184,
+    "accuracy": 0.7609311122012954,
+    "balanced_accuracy": 0.7158281443121708,
+    "precision": 0.9117801457604702,
+    "attack_recall": 0.4628880359126826,
+    "f1": 0.6140421761148939,
+    "false_positive_rate": 0.031231747288340952,
+    "roc_auc": 0.9159969162395066,
+    "average_precision": 0.8844716945747203,
+    "threshold": 0.08473278233429632
+  },
+  "per_file_labels": {
+    "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv": {
+      "BENIGN": 168186,
+      "Web Attack \ufffd Brute Force": 1507,
+      "Web Attack \ufffd Sql Injection": 21,
+      "Web Attack \ufffd XSS": 652
+    },
+    "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv": {
+      "BENIGN": 288566,
+      "Infiltration": 36
+    },
+    "Friday-WorkingHours-Morning.pcap_ISCX.csv": {
+      "BENIGN": 189067,
+      "Bot": 1966
+    },
+    "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv": {
+      "BENIGN": 127537,
+      "PortScan": 158930
+    },
+    "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv": {
+      "BENIGN": 97718,
+      "DDoS": 128027
+    }
+  },
+  "files_sha256": {
+    "day_metrics.csv": "dca319dac8ca326419b723f273902cb0bfd9aa50f1dc49d163e1f4742d91fb2c",
+    "per_file_metrics.csv": "84f13ad4e9c1622f8467c732520beab97e4a58546b5677d08f64e9f016a8eb0c",
+    "feature_importance.csv": "d7309b839e7bdc5d1f20008332a734115b28db89d5245ae8544b3281c340cc40",
+    "feature_importance.png": "5091fb6104e987a9ac363b444828def4a2120567b598bab764d875bcbd83531f"
+  },
+  "labels_used_as_features": false,
+  "physical_topology_validation": false,
+  "sensor_placement_empirically_validated": false,
+  "created_utc": "2026-11-18T18:47:04.287028+00:00"
+}

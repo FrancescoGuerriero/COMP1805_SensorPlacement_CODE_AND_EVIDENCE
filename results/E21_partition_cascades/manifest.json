@@ -1,0 +1,103 @@
+{
+  "experiment": "E21 connectivity-aware bridge and multi-link cascading failure simulation",
+  "topology_source": "Internet Topology Zoo (historical simple undirected graphs)",
+  "assumptions": "Entry/target roles, route weights and failure scenarios are simulated, not operational network logs",
+  "demand_denominator": "Fixed original equal importance of every entry-target pair. Disconnected pairs contribute 0. Conditional coverage among connected pairs reported separately.",
+  "event_selection": "Top single bridges by disconnected demand, top nonbridge dual cuts by disconnected demand, third link chosen for extra disruption; deterministic tie-breaking. Selection excludes optimiser results.",
+  "event_scope": "2-link cut consists of two originally nonbridge edges, each singly harmless for whole-graph connectivity; together cause a partition. 3-link event extends one of these cuts.",
+  "post_event_safeguard": "adopt restart iff its post-event monitored demand exceeds frozen placement; extra optimisation budget applies; safeguard cannot restore disconnected demands",
+  "bootstrap_scope": "paired seed-level bootstrap; fixed selected event scenarios; no sampling of field failures",
+  "topologies": [
+    {
+      "topology": "Aarnet",
+      "source_file": "data/topologies/Aarnet_derived.json",
+      "source_sha256": "7565347aa871ec65f4e76c5392002e893d5f7f005c0062548f60f8aa7f4562ac",
+      "nodes": 19,
+      "edges": 24,
+      "entries": [
+        "0",
+        "5",
+        "11"
+      ],
+      "targets": [
+        "9",
+        "18",
+        "6"
+      ],
+      "eligible": 13,
+      "sensor_budget": 3,
+      "total_demand_pairs": 9,
+      "event_count": 5
+    },
+    {
+      "topology": "Geant2012",
+      "source_file": "data/topologies/Geant2012_derived.json",
+      "source_sha256": "bf2e50d416e9a369ecdcc8c474fb3ae1500e7565f520036b18a52f9661eb93d7",
+      "nodes": 40,
+      "edges": 61,
+      "entries": [
+        "34",
+        "32",
+        "24"
+      ],
+      "targets": [
+        "14",
+        "31",
+        "15"
+      ],
+      "eligible": 34,
+      "sensor_budget": 2,
+      "total_demand_pairs": 9,
+      "event_count": 5
+    },
+    {
+      "topology": "Garr201201",
+      "source_file": "data/topologies/Garr201201_derived.json",
+      "source_sha256": "2234d2497b2901ea4d4ecd6e5c8cfe4453d8d00406cf2eb24cae57b9d6df53eb",
+      "nodes": 61,
+      "edges": 75,
+      "entries": [
+        "0",
+        "51",
+        "1"
+      ],
+      "targets": [
+        "48",
+        "22",
+        "45"
+      ],
+      "eligible": 55,
+      "sensor_budget": 2,
+      "total_demand_pairs": 9,
+      "event_count": 5
+    }
+  ],
+  "names": [
+    "Aarnet",
+    "Geant2012",
+    "Garr201201"
+  ],
+  "runs": 20,
+  "evaluations": 100,
+  "population_size": 20,
+  "paths_per_pair": 12,
+  "bridge_count": 2,
+  "cascade_pairs": 2,
+  "triple_count": 1,
+  "seed_start": 82100,
+  "oracle_limit": 5000,
+  "bootstrap_replicates": 1000,
+  "total_events": 15,
+  "unique_original_stochastic_runs": 180,
+  "post_event_stochastic_runs": 900,
+  "total_stochastic_fitness_evaluations": 108000,
+  "additional_incumbent_assessments": 900,
+  "output_sha256": {
+    "runs.csv": "ce21c32d0a452b5e567c43906e3bb4ac6e69faf4859ac3d0730a6e642bb9371e",
+    "events.csv": "24c310322f10315d6fec5ef0ffd9ce2e7e98b423cba9673a4c724bd2e54f26a9",
+    "summary.csv": "55adc3033b3957540812d6dcd4aa5670a97ba005712093278927215e87915523",
+    "paired_bootstrap.csv": "1d2b1a66520951b40b0ed2aa224d1db27c4eaa239cc5e48db2bf560507061bf3",
+    "deterministic_references.csv": "b8dd51f953d15d26d0652e9b2792ae5c9fe978b9c96fe13e1d53e0796f79a8f2",
+    "original_references.csv": "356d5e94e4a8f335d8d1bc2d03272e2cb1b34f37e0d62936e2d5ec3e301ef729"
+  }
+}

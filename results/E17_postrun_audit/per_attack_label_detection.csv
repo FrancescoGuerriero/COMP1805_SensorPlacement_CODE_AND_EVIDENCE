@@ -1,0 +1,13 @@
+partition,filename,label,attack_label,rows,flagged_as_attack,detection_rate,interpretation
+validation,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,BENIGN,0,168186,2157,0.01282508651136242,benign false-positive rate
+validation,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,WEB ATTACK � BRUTE FORCE,1,1507,194,0.12873258128732581,attack-family recall
+validation,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,WEB ATTACK � SQL INJECTION,1,21,14,0.6666666666666666,attack-family recall
+validation,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,WEB ATTACK � XSS,1,652,58,0.08895705521472393,attack-family recall
+validation,Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,BENIGN,0,288566,20323,0.07042756249870047,benign false-positive rate
+validation,Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,INFILTRATION,1,36,8,0.2222222222222222,attack-family recall
+test,Friday-WorkingHours-Morning.pcap_ISCX.csv,BENIGN,0,189067,2856,0.015105756160514527,benign false-positive rate
+test,Friday-WorkingHours-Morning.pcap_ISCX.csv,BOT,1,1966,11,0.005595116988809766,attack-family recall
+test,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,BENIGN,0,127537,2156,0.01690489818640865,benign false-positive rate
+test,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,PORTSCAN,1,158930,5753,0.036198326307179264,attack-family recall
+test,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,BENIGN,0,97718,7928,0.08113141898114984,benign false-positive rate
+test,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,DDOS,1,128027,127975,0.9995938356752873,attack-family recall

@@ -1,0 +1,35 @@
+{
+  "inputs": {
+    "E07": {
+      "path": "results/E07_larger_topologies/summary.csv",
+      "sha256": "93a394690bd068725bb6d9cd8b2e3f44ff040c25fb85eb3298bf8c66b22677aa"
+    },
+    "E08": {
+      "path": "results/E08_parameter_sensitivity/summary.csv",
+      "sha256": "57bebdf332c4a45e9cbb8d683576acf703792842568b5faf9bf879d7f241ceaf"
+    },
+    "E09_RUNS": {
+      "path": "results/E09_seed_robustness/runs.csv",
+      "sha256": "1a9f7283e739e41eb3b4bf21a2ca5142aee18364724f9984799e7e655749cda8"
+    },
+    "E09_SUMMARY": {
+      "path": "results/E09_seed_robustness/summary.csv",
+      "sha256": "5b5a13c1fdec1c9e20ba8f01f4925218266e8734ced073ad858b3095cfacf651"
+    },
+    "E09_MANIFEST": {
+      "path": "results/E09_seed_robustness/manifest.json",
+      "sha256": "afed43263442b2953059ba18458ca44326b3ca399a8be315742ee616e3e5bf29"
+    },
+    "E09_EXACT": {
+      "path": "results/E09_seed_robustness/deterministic_references.csv",
+      "sha256": "32543fb50e69a564cc2e2060d580d74916ae0ee5920c2760259426d8c44d5592"
+    },
+    "E09_BOOTSTRAP": {
+      "path": "results/E09_seed_robustness/paired_bootstrap.csv",
+      "sha256": "0050d3029de7142af42617213baf3441de4af0facfcea50efd8da46d13543235"
+    }
+  },
+  "networks": 3,
+  "e09_runs": 390,
+  "e09_seeds": 30
+}
