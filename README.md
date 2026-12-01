@@ -86,9 +86,17 @@ python scripts/run_ga.py --runs 30 --population-size 20 --swarm-size 20 --evalua
 
 An existing virtual environment need not be recreated. The original README also documents `bash setup.sh` for a fresh checkout; inspect that script before running it, since it may execute several experiments. Avoid extracting another `COMP1805_SensorPlacement/` folder *inside* the existing project root.
 
-### Optional empirical dataset
+### CIC-IDS2017 dataset — official download (E12–E17)
 
-For E12–E17 obtain the **original** CIC-IDS2017 files from the [Canadian Institute for Cybersecurity](https://www.unb.ca/cic/datasets/ids-2017.html). Local data may be stored under `data/cicids2017/`, including `MachineLearningCSV/MachineLearningCVE/`. Original CSVs are not included with the repository and are ignored by Git. E16/E17 conclusions require genuine local experiment outputs rather than synthetic unit-test fixtures.
+**Official source and download:** [CIC-IDS2017 — Canadian Institute for Cybersecurity, University of New Brunswick](https://www.unb.ca/cic/datasets/ids-2017.html).
+
+1. Open the official dataset page and follow its **Download this dataset** instructions.
+2. Obtain **`MachineLearningCSV.zip`** (the labelled flow CSVs used for the Python IDS experiments), and extract it locally.
+3. Place the extracted CSV files under `data/cicids2017/MachineLearningCSV/MachineLearningCVE/`; consult [`data/cicids2017/README.md`](data/cicids2017/README.md) for the required files and training/evaluation day separation. For scripts accepting `--train-csv` and `--eval-csv`, supply the actual local CSV paths.
+
+**Availability and provenance:** The original CSVs and download ZIP are **not committed to this public GitHub repository**; `.gitignore` excludes them. Download them from the official publisher rather than expecting them in the source checkout. Do not modify labels or mix training and evaluation days. E16/E17 conclusions require genuine local experiment outputs, not synthetic unit-test fixtures.
+
+**Dataset citation:** Sharafaldin, I., Habibi Lashkari, A. and Ghorbani, A.A. (2018). *Toward Generating a New Intrusion Detection Dataset and Intrusion Traffic Characterization*. 4th International Conference on Information Systems Security and Privacy (ICISSP).
 
 ## 5. Experiment commands and evidence checks
 
