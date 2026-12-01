@@ -1,0 +1,51 @@
+{
+  "experiment": "E01 / scenario construction only \u2014 NOT an optimisation result",
+  "dataset": "Internet Topology Zoo / Abilene historical backbone connectivity",
+  "provenance": {
+    "name": "Abilene",
+    "source_network_date": "2005_02",
+    "source": "Internet Topology Zoo (Knight et al., 2011)",
+    "source_file": "https://raw.githubusercontent.com/mroughan/InternetTopologyZoo/main/graphml/Abilene.graphml",
+    "license": "CC BY 4.0",
+    "transformation": "Node labels, coordinates and undirected links transcribed to compact JSON; no security observations included."
+  },
+  "input_file": "Abilene_derived.json",
+  "input_sha256": "a10e34eacd5b53480a79fc49cbc39f8ef6129780e5b87dcb6dc7d9df95a3b899",
+  "graph_nodes": 11,
+  "graph_edges": 14,
+  "entries": [
+    "Seattle",
+    "New York"
+  ],
+  "protected_assets": [
+    "Atlanta",
+    "Houston"
+  ],
+  "eligible_sensor_locations": [
+    "Chicago",
+    "Indianapolis",
+    "Washington DC",
+    "Sunnyvale",
+    "Los Angeles",
+    "Denver",
+    "Kansas City"
+  ],
+  "sensor_budget": 2,
+  "candidate_path_count": 23,
+  "path_weight_sum": 1.0,
+  "path_generation": "first 6 shortest SIMPLE paths per entry-target pair",
+  "path_weights": "equal weight per entry-target pair; within each pair inverse(1 + additional hops); normalized",
+  "example_sensors": [
+    "Denver",
+    "Kansas City"
+  ],
+  "example_coverage_fraction": 0.5499474057304886,
+  "coverage_interpretation": "Fraction of hypothetical weighted paths containing >=1 chosen eligible node. Not measured IDS detection.",
+  "assumptions": [
+    "Observed topology links are undirected and treated as possible two-way transitions",
+    "Entry points and protected assets are simulated and cannot be instrumented",
+    "Path choice is hypothetical shortest-simple-path enumeration, not actual attacker movement",
+    "Each eligible node has unit installation cost; no sensor failures in E01",
+    "Path weights are researcher-defined and not empirical attack probabilities"
+  ]
+}

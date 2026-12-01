@@ -1,0 +1,176 @@
+{
+  "experiment": "E07 larger real topologies with synthetic security scenarios",
+  "topology_name": "Aarnet",
+  "source": {
+    "name": "Aarnet",
+    "source": "https://github.com/mroughan/InternetTopologyZoo/blob/main/graphml/Aarnet.graphml",
+    "upstream_github_blob_sha": "eae22a33e22e504c327a9710fc0325ae0f577b65",
+    "source_type": "Internet Topology Zoo, historic operator connectivity",
+    "transformation": "GraphML node IDs, labels, edges retained as undirected simple graph; parallel links collapsed; unsupported attributes omitted",
+    "original_node_count": 19,
+    "original_edge_records": 24,
+    "component_sizes": [
+      19
+    ]
+  },
+  "source_file_sha256": "7565347aa871ec65f4e76c5392002e893d5f7f005c0062548f60f8aa7f4562ac",
+  "nodes": 19,
+  "edges": 24,
+  "entry_ids": [
+    "0",
+    "5",
+    "11"
+  ],
+  "entry_labels": "Sydney1,Cairns,Perth1",
+  "target_ids": [
+    "9",
+    "18",
+    "6"
+  ],
+  "target_labels": "Hobart,Darwin,Brisbane1",
+  "eligible": 13,
+  "sensor_budget": 4,
+  "attack_path_count": 64,
+  "path_rule": "first 8 shortest SIMPLE paths per entry-target pair",
+  "weight_rule": "equal weight per entry-target pair; within each pair inverse(1 + additional hops); normalized",
+  "feasible_placements": 715,
+  "seeds": [
+    1805,
+    1806,
+    1807,
+    1808,
+    1809,
+    1810,
+    1811,
+    1812,
+    1813,
+    1814,
+    1815,
+    1816,
+    1817,
+    1818,
+    1819,
+    1820,
+    1821,
+    1822,
+    1823,
+    1824,
+    1825,
+    1826,
+    1827,
+    1828,
+    1829,
+    1830,
+    1831,
+    1832,
+    1833,
+    1834
+  ],
+  "GA_config": {
+    "population_size": 20,
+    "evaluation_budget": 400,
+    "crossover_rate": 0.8,
+    "mutation_rate": null,
+    "tournament_size": 3,
+    "elite_count": 2
+  },
+  "BPSO_config": {
+    "swarm_size": 20,
+    "evaluation_budget": 400,
+    "inertia": 0.7,
+    "cognitive": 1.5,
+    "social": 1.5,
+    "velocity_limit": 4.0
+  },
+  "equal_budget": 400,
+  "evaluation_definition": "One actual scenario.coverage call, including duplicates and initial population; GA elites reuse cached score.",
+  "results": {
+    "GA": {
+      "mean": 0.9138361698278199,
+      "sample_sd": 0.0,
+      "median": 0.9138361698278199,
+      "min": 0.9138361698278199,
+      "max": 0.9138361698278199,
+      "runs": 30
+    },
+    "BPSO": {
+      "mean": 0.9136662341350636,
+      "sample_sd": 0.000646711006781367,
+      "median": 0.9138361698278199,
+      "min": 0.9112871344364758,
+      "max": 0.9138361698278199,
+      "runs": 30
+    },
+    "random_search": {
+      "mean": 0.9138361698278199,
+      "sample_sd": 0.0,
+      "median": 0.9138361698278199,
+      "min": 0.9138361698278199,
+      "max": 0.9138361698278199,
+      "runs": 30
+    }
+  },
+  "runtime_seconds": {
+    "GA": {
+      "mean": 0.009298032299996824,
+      "sample_sd": 0.0003820321223500167,
+      "median": 0.009162777999989657,
+      "min": 0.008859545000007074,
+      "max": 0.010576099999980215,
+      "runs": 30
+    },
+    "BPSO": {
+      "mean": 0.01065673766666085,
+      "sample_sd": 0.0003890577763896885,
+      "median": 0.010563540499987312,
+      "min": 0.010176285000000007,
+      "max": 0.011970197999971788,
+      "runs": 30
+    },
+    "random_search": {
+      "mean": 0.0068288290666619865,
+      "sample_sd": 0.0001321621667209648,
+      "median": 0.006810036500013439,
+      "min": 0.00662817099998847,
+      "max": 0.007170830999996269,
+      "runs": 30
+    }
+  },
+  "greedy": {
+    "method": "E04_greedy",
+    "sensors": [
+      "1",
+      "13",
+      "16",
+      "4"
+    ],
+    "weighted_coverage": 0.9112871344364758,
+    "evaluations": 46,
+    "seed": null
+  },
+  "degree": {
+    "method": "E03_degree",
+    "sensors": [
+      "13",
+      "14",
+      "15",
+      "16"
+    ],
+    "weighted_coverage": 0.8106741156926853,
+    "evaluations": 1,
+    "seed": null
+  },
+  "exact_optimum": {
+    "method": "small_graph_exact_oracle",
+    "sensors": [
+      "12",
+      "13",
+      "3",
+      "4"
+    ],
+    "weighted_coverage": 0.9138361698278199,
+    "evaluations": 715,
+    "seed": null
+  },
+  "disclaimer": "Historic real connectivity only. All attack entry/target roles, path weights and sensor observability are hypothetical. This is not measured IDS detection accuracy."
+}

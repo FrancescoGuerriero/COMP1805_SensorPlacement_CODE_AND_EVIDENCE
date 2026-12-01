@@ -1,0 +1,97 @@
+{
+  "experiment": "E15 sensor budget, candidate route count, and post-optimisation route-set stress",
+  "scope": "Real historical topology connectivity; synthetic security roles/routes/weights",
+  "topologies": [
+    {
+      "name": "Aarnet",
+      "nodes": 19,
+      "edges": 24,
+      "source_sha256": "7565347aa871ec65f4e76c5392002e893d5f7f005c0062548f60f8aa7f4562ac",
+      "eligible_count": 13,
+      "entries": [
+        "0",
+        "5",
+        "11"
+      ],
+      "targets": [
+        "9",
+        "18",
+        "6"
+      ],
+      "origin": "Internet Topology Zoo derived graph"
+    },
+    {
+      "name": "Geant2012",
+      "nodes": 40,
+      "edges": 61,
+      "source_sha256": "bf2e50d416e9a369ecdcc8c474fb3ae1500e7565f520036b18a52f9661eb93d7",
+      "eligible_count": 34,
+      "entries": [
+        "34",
+        "32",
+        "24"
+      ],
+      "targets": [
+        "14",
+        "31",
+        "15"
+      ],
+      "origin": "Internet Topology Zoo derived graph"
+    },
+    {
+      "name": "Garr201201",
+      "nodes": 61,
+      "edges": 75,
+      "source_sha256": "2234d2497b2901ea4d4ecd6e5c8cfe4453d8d00406cf2eb24cae57b9d6df53eb",
+      "eligible_count": 55,
+      "entries": [
+        "0",
+        "51",
+        "1"
+      ],
+      "targets": [
+        "48",
+        "22",
+        "45"
+      ],
+      "origin": "Internet Topology Zoo derived graph"
+    }
+  ],
+  "sensor_budgets": [
+    1,
+    2,
+    4
+  ],
+  "path_caps": [
+    2,
+    6,
+    12
+  ],
+  "stress_path_cap": 16,
+  "runs_per_configuration": 15,
+  "seeds": [
+    91805,
+    91806,
+    91807,
+    91808,
+    91809,
+    91810,
+    91811,
+    91812,
+    91813,
+    91814,
+    91815,
+    91816,
+    91817,
+    91818,
+    91819
+  ],
+  "evaluation_budget_per_stochastic_run": 100,
+  "population_size": 20,
+  "oracle_limit": 2000,
+  "total_stochastic_runs": 1215,
+  "total_optimisation_evaluations": 121500,
+  "comparison_note": "GA/BPSO/random each use identical evaluation budget; greedy/exact cost documented separately",
+  "stress_note": "Stress rescores selected placements on the expanded candidate path set without refitting; overlapping paths and fixed entry/target roles mean it is not independent real-world validation. Stress scoring is additional held-out evaluation not charged to optimisation budget.",
+  "no_measured_ids_claims": true
+}

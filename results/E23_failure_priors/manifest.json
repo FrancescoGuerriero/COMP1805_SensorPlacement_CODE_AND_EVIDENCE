@@ -1,0 +1,76 @@
+{
+  "experiment": "E23 minimax and hypothetical failure-prior sensitivity",
+  "topologies": [
+    {
+      "topology": "Aarnet",
+      "sha256": "7565347aa871ec65f4e76c5392002e893d5f7f005c0062548f60f8aa7f4562ac",
+      "eligible": 13,
+      "sensor_budget": 3
+    },
+    {
+      "topology": "Geant2012",
+      "sha256": "bf2e50d416e9a369ecdcc8c474fb3ae1500e7565f520036b18a52f9661eb93d7",
+      "eligible": 34,
+      "sensor_budget": 2
+    },
+    {
+      "topology": "Garr201201",
+      "sha256": "2234d2497b2901ea4d4ecd6e5c8cfe4453d8d00406cf2eb24cae57b9d6df53eb",
+      "eligible": 55,
+      "sensor_budget": 2
+    }
+  ],
+  "methods": [
+    "GA_uniform",
+    "BPSO_uniform",
+    "random_uniform",
+    "GA_partition_heavy",
+    "BPSO_partition_heavy",
+    "GA_route_heavy",
+    "BPSO_route_heavy",
+    "GA_minimax",
+    "BPSO_minimax",
+    "random_minimax",
+    "GA_hybrid",
+    "BPSO_hybrid",
+    "GA_nominal",
+    "BPSO_nominal",
+    "GA_nominal_costmatched",
+    "BPSO_nominal_costmatched"
+  ],
+  "runs_per_method_topology": 15,
+  "evaluations": 100,
+  "population_size": 20,
+  "paths_per_pair": 12,
+  "seed_start": 92300,
+  "event_seed": 72200,
+  "bootstrap_reps": 1000,
+  "training_scenarios": 8,
+  "holdout_scenarios": 6,
+  "event_split": "Train nominal, high01/02, uniform01/02, route01, bridge01, double01; holdout high03, uniform03, route03, bridge02, double02, triple01",
+  "out_of_family_holdout": "triple cascade not represented in training",
+  "hypothetical_profiles": {
+    "uniform": "all weights 1",
+    "partition_heavy": "bridge/double/triple weights 5",
+    "route_heavy": "route shifts weight 5"
+  },
+  "no_empirical_failure_probability_claim": true,
+  "weight_normalization": "separately within train and within holdout; conditional on listed events",
+  "risk_objective": "expected weighted coverage, minimax, or 0.65*uniform mean+0.35*min",
+  "costmatched_nominal_fitness_evaluations": 800,
+  "raw_scenario_coverage_calls_total": 513000,
+  "candidate_fitness_calls_total": 135000,
+  "stochastic_runs": 720,
+  "exact_oracle_search": "train oracle for training objective, holdout oracle is retrospective diagnostic only",
+  "physical_network_measurements": false,
+  "source_data": "Historical Internet Topology Zoo connectivity; simulated security routing, outages, weights",
+  "output_sha256": {
+    "event_catalogue.csv": "441e01b28bf92fd236bdd108ea241dad9843ae0f03eb0038b73747f3fb90a5d3",
+    "assumed_prior_weights.csv": "b27513715119ef54478ccb18c2998f58226f6db7b398a33ff3dd3e44437a14eb",
+    "runs.csv": "2aa0c51e8047d51657f9e237e317cfc729515ed7c526cc849f5bba75468803a2",
+    "summary.csv": "36789f7a19b2c55735ebce81b6003d32081fdad15308a754a2c5a9bd819f839e",
+    "exact_references.csv": "74782d3a53607c807b9a02c1d8a6c4add44de949fcce613419ed58cccb72de63",
+    "paired_bootstrap.csv": "a3a4eec2062e9242f4d630d2661eeacd78b5a21180dd2c05ef3a075c69ef77a4",
+    "prior_sensitivity.png": "c018bbc42cb332b21de1ec55fbf5ca2d2cd8d105967fc1f62c43a246aa731092"
+  }
+}

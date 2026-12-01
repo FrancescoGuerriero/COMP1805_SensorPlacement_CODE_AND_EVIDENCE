@@ -1,0 +1,16 @@
+purpose,source_file,suggested_section,review_note
+Dataset provenance,ATTRIBUTION.md,Introduction/Methods,Historical topology vs simulated security assumptions
+Network configuration,results/E07_larger_topologies/manifest.json,Methods/Experiments,"Nodes, edges, entries, protected assets, k and path assumptions"
+Core baseline,results/comparison/baseline_comparison.csv,Experiments,Abilene baseline and exact small oracle
+Core algorithm,src/sensorplacement/bpso.py,Methods,BPSO velocity/sigmoid/repair
+Comparison algorithm,src/sensorplacement/ga.py,Methods,GA selection/crossover/mutation/repair
+Three-network comparison,results/E07_larger_topologies/summary.csv,Experiments,Mean and SD with separate greedy/optimal costs
+Equal budgets,results/E07_budget_comparison/budget_summary.csv,Experiments,40/100/400 fitness calls
+Sensitivity,results/E08_parameter_sensitivity/summary.csv,Experiments/Discussion,One-factor-at-a-time settings and cautions
+Confirmation,results/E09_seed_robustness/runs.csv,Experiments/Discussion,Unseen seeds but same network scenarios
+Failure robustness,results/E09_seed_robustness/deterministic_references.csv,Discussion,Nominal and robust objective reference differ on GARR
+Uncertainty,results/E09_seed_robustness/paired_bootstrap.csv,Discussion,"Paired seed CIs, exploratory and uncorrected"
+Audit verification,results/E10_evidence_audit/validation_checks.csv,Appendix/local evidence only,File integrity and numeric consistency
+Wiki visual,results/E07_larger_topologies/mean_convergence.png,Wiki,Convergence on larger graphs
+Wiki visual,results/E08_parameter_sensitivity/E08-E_sensitivity.png,Wiki,GA crossover exploration
+Wiki visual,results/E09_seed_robustness/coverage_robustness_tradeoff.png,Wiki,Nominal vs failure objective trade-off

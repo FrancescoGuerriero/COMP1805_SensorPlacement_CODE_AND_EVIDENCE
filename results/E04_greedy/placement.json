@@ -1,0 +1,15 @@
+{
+  "method": "E04_greedy",
+  "sensors": [
+    "2",
+    "7"
+  ],
+  "weighted_coverage": 0.7037723049248054,
+  "evaluations": 13,
+  "seed": null,
+  "sensors_labels": [
+    "Washington DC",
+    "Kansas City"
+  ],
+  "weighted_coverage_percent": 70.37723
+}

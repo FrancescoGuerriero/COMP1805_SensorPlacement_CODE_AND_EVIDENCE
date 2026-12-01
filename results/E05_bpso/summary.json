@@ -1,0 +1,116 @@
+{
+  "experiment": "E05 Binary Particle Swarm Optimisation for sensor placement",
+  "scenario": {
+    "topology_path": "/mnt/data/work1805/COMP1805_SensorPlacement/data/topologies/Abilene_derived.json",
+    "topology_sha256": "a10e34eacd5b53480a79fc49cbc39f8ef6129780e5b87dcb6dc7d9df95a3b899",
+    "provenance": {
+      "name": "Abilene",
+      "source_network_date": "2005_02",
+      "source": "Internet Topology Zoo (Knight et al., 2011)",
+      "source_file": "https://raw.githubusercontent.com/mroughan/InternetTopologyZoo/main/graphml/Abilene.graphml",
+      "license": "CC BY 4.0",
+      "transformation": "Node labels, coordinates and undirected links transcribed to compact JSON; no security observations included."
+    },
+    "nodes": 11,
+    "links": 14,
+    "entries": [
+      "3",
+      "0"
+    ],
+    "targets": [
+      "9",
+      "8"
+    ],
+    "eligible": [
+      "1",
+      "10",
+      "2",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "paths_count": 23,
+    "sensor_budget": 2,
+    "path_generation_rule": "first 6 shortest SIMPLE paths per entry-target pair",
+    "path_weight_rule": "equal weight per entry-target pair; within each pair inverse(1 + additional hops); normalized"
+  },
+  "config": {
+    "swarm_size": 20,
+    "evaluation_budget": 400,
+    "inertia": 0.7,
+    "cognitive": 1.5,
+    "social": 1.5,
+    "velocity_limit": 4.0
+  },
+  "seeds": [
+    1805,
+    1806,
+    1807,
+    1808,
+    1809,
+    1810,
+    1811,
+    1812,
+    1813,
+    1814,
+    1815,
+    1816,
+    1817,
+    1818,
+    1819,
+    1820,
+    1821,
+    1822,
+    1823,
+    1824,
+    1825,
+    1826,
+    1827,
+    1828,
+    1829,
+    1830,
+    1831,
+    1832,
+    1833,
+    1834
+  ],
+  "objective": "maximize simulated weighted path coverage, with exactly k eligible sensors",
+  "evaluation_definition": "one direct coverage() invocation (including repeats); initial swarm included",
+  "method": "classical velocity update, sigmoid Bernoulli bit sampling, priority-based cardinality repair",
+  "greedy": {
+    "coverage": 0.7037723049248054,
+    "evaluations": 13
+  },
+  "exact_optimum": {
+    "coverage": 0.7037723049248054,
+    "evaluations": 21,
+    "available": true,
+    "total_combinations": 21
+  },
+  "bpso": {
+    "n": 30,
+    "mean": 0.7037723049248054,
+    "sample_sd": 0.0,
+    "median": 0.7037723049248054,
+    "minimum": 0.7037723049248054,
+    "maximum": 0.7037723049248054
+  },
+  "random_search_same_evaluations": {
+    "n": 30,
+    "mean": 0.7037723049248054,
+    "sample_sd": 0.0,
+    "median": 0.7037723049248054,
+    "minimum": 0.7037723049248054,
+    "maximum": 0.7037723049248054
+  },
+  "bpso_exact_successes": 30,
+  "limitations": [
+    "Real topology connectivity; simulated entry/target roles, hypothetical attack paths/weights",
+    "Coverage is opportunity for observation, NOT empirical attack detection rate",
+    "Small graph has few combinations; large evaluation budget can saturate the search space",
+    "Greedy baseline uses a different count of objective evaluations (reported explicitly)",
+    "BPSO velocity update requires cardinality repair; repair changes proposal distribution",
+    "Comparison with GA and larger graphs belongs to later stages"
+  ]
+}

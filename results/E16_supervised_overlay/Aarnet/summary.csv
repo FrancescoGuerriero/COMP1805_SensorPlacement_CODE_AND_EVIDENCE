@@ -1,0 +1,5 @@
+method,flows,sensors,observed_visible_flows,attack_visible_flows,attack_visibility_rate,attack_recall_end_to_end,precision,f1,false_positive_rate,true_positives,false_positives,true_negatives,false_negatives,attacks_missed_route,attacks_missed_detector,recall_if_visible
+GA_reference,200,13;16;7,179,89,0.89,0.37,0.925,0.5285714285714286,0.03,37,3,97,63,11,52,0.4157303370786517
+BPSO_reference,200,13;3;7,179,89,0.89,0.37,0.925,0.5285714285714286,0.03,37,3,97,63,11,52,0.4157303370786517
+random_search,200,13;16;7,179,89,0.89,0.37,0.925,0.5285714285714286,0.03,37,3,97,63,11,52,0.4157303370786517
+greedy,200,13;16;4,179,89,0.89,0.37,0.925,0.5285714285714286,0.03,37,3,97,63,11,52,0.4157303370786517

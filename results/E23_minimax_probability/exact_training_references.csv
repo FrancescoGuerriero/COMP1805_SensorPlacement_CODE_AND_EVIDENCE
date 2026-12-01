@@ -1,0 +1,16 @@
+topology,objective,exact_training_best,best_sensors,exact_placements,train_scenario_calls_once_per_placement
+Aarnet,maximin,0.5849124223461833,12;13;3,286,1716
+Aarnet,weighted_uniform,0.7639219394158241,13;16;4,286,1716
+Aarnet,weighted_nominal_focus,0.8351077826766938,13;16;4,286,1716
+Aarnet,weighted_bridge_focus,0.6489899091348422,13;16;4,286,1716
+Aarnet,weighted_high_usage_focus,0.8179339045441885,13;16;4,286,1716
+Geant2012,maximin,0.9047280300492159,4;9,561,3366
+Geant2012,weighted_uniform,0.9093576596788454,4;9,561,3366
+Geant2012,weighted_nominal_focus,0.909856235177421,4;9,561,3366
+Geant2012,weighted_bridge_focus,0.909886760207946,4;9,561,3366
+Geant2012,weighted_high_usage_focus,0.90880210412329,4;9,561,3366
+Garr201201,maximin,0.6115929251674173,49;55,1485,8910
+Garr201201,weighted_uniform,0.8408640236508893,49;55,1485,8910
+Garr201201,weighted_nominal_focus,0.8968975347238916,49;55,1485,8910
+Garr201201,weighted_bridge_focus,0.7255873220886908,49;55,1485,8910
+Garr201201,weighted_high_usage_focus,0.9007452677744561,49;55,1485,8910

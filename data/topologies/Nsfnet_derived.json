@@ -1,0 +1,125 @@
+{
+  "name": "Nsfnet",
+  "source": "https://github.com/mroughan/InternetTopologyZoo/blob/main/gml/Nsfnet.gml",
+  "upstream_github_blob_sha": "40686c419bb701e36709c91b71e35d3fa4bc47be",
+  "source_type": "Internet Topology Zoo historical operator topology",
+  "transformation": "GML node IDs and labels, undirected simple links; geographical and nonessential attributes omitted",
+  "original_node_count": 13,
+  "original_edge_records": 15,
+  "nodes": [
+    {
+      "id": "0",
+      "label": "SEQSUINET, Rice University, Houston"
+    },
+    {
+      "id": "1",
+      "label": "Jon Von Neumann Center, Princeton, NJ"
+    },
+    {
+      "id": "2",
+      "label": "SURANET, Georgia Tech, Atlanta"
+    },
+    {
+      "id": "3",
+      "label": "Pittsburgh Supercomputer Center"
+    },
+    {
+      "id": "4",
+      "label": "Cornell Theory Center, Ithaca NY"
+    },
+    {
+      "id": "5",
+      "label": "NorthWestNet, Seattle"
+    },
+    {
+      "id": "6",
+      "label": "BARRnet, Palo Alto"
+    },
+    {
+      "id": "7",
+      "label": "San Diego Supercomputer Center"
+    },
+    {
+      "id": "8",
+      "label": "Westnet, Salt Lake City"
+    },
+    {
+      "id": "9",
+      "label": "NCAR, Boulder"
+    },
+    {
+      "id": "10",
+      "label": "MIDnet, Lincoln, NE"
+    },
+    {
+      "id": "11",
+      "label": "NCSA, University of Illinois, Champaign"
+    },
+    {
+      "id": "12",
+      "label": "Merit Univ of Michigan, Ann Arbor"
+    }
+  ],
+  "edges": [
+    [
+      "0",
+      "2"
+    ],
+    [
+      "0",
+      "11"
+    ],
+    [
+      "0",
+      "7"
+    ],
+    [
+      "1",
+      "2"
+    ],
+    [
+      "1",
+      "4"
+    ],
+    [
+      "3",
+      "12"
+    ],
+    [
+      "4",
+      "12"
+    ],
+    [
+      "5",
+      "9"
+    ],
+    [
+      "5",
+      "6"
+    ],
+    [
+      "6",
+      "12"
+    ],
+    [
+      "6",
+      "7"
+    ],
+    [
+      "8",
+      "9"
+    ],
+    [
+      "9",
+      "11"
+    ],
+    [
+      "10",
+      "11"
+    ],
+    [
+      "11",
+      "12"
+    ]
+  ]
+}

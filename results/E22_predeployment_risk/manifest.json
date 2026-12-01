@@ -1,0 +1,59 @@
+{
+  "experiment": "E22 predeployment risk-aware placement",
+  "algorithmic_budget": 100,
+  "population": 20,
+  "runs_per_method_per_topology": 20,
+  "methods": [
+    "GA_risk",
+    "BPSO_risk",
+    "random_risk",
+    "GA_nominal",
+    "BPSO_nominal",
+    "GA_nominal_costmatched",
+    "BPSO_nominal_costmatched"
+  ],
+  "source_data": "Internet Topology Zoo derived connectivity only",
+  "failure_probabilities": "none; deliberately uniform training/holdout scenario weights",
+  "train_scenarios_per_topology": 6,
+  "holdout_scenarios_per_topology": 8,
+  "score": "0.65*mean_scenario_coverage + 0.35*mean_of_worst_25_percent_scenarios",
+  "split_rule": "Train=nominal,3 E20 high-usage link cuts,2 E21 single bridges; holdout=3 E20 uniform link cuts,2 E20 route shifts,2 E21 two-link cuts,1 E21 three-link cascade",
+  "nominal_costmatched_budget": 600,
+  "fairness_caveat": "Risk search uses 6 scenario coverage calls per fitness evaluation; nominal fitness one; compare costmatched controls separately. Holdout metrics are post-hoc and excluded from optimisation budget.",
+  "event_seed": 72200,
+  "seed_start": 92200,
+  "paths_per_pair": 12,
+  "bootstrap_reps": 1000,
+  "topologies": [
+    {
+      "topology": "Aarnet",
+      "source_sha256": "7565347aa871ec65f4e76c5392002e893d5f7f005c0062548f60f8aa7f4562ac",
+      "train_scenarios": 6,
+      "holdout_scenarios": 8
+    },
+    {
+      "topology": "Geant2012",
+      "source_sha256": "bf2e50d416e9a369ecdcc8c474fb3ae1500e7565f520036b18a52f9661eb93d7",
+      "train_scenarios": 6,
+      "holdout_scenarios": 8
+    },
+    {
+      "topology": "Garr201201",
+      "source_sha256": "2234d2497b2901ea4d4ecd6e5c8cfe4453d8d00406cf2eb24cae57b9d6df53eb",
+      "train_scenarios": 6,
+      "holdout_scenarios": 8
+    }
+  ],
+  "run_count": 420,
+  "optimization_scenario_calls": 192000,
+  "hypothetical_only": true,
+  "physical_network_measurements": false,
+  "output_sha256": {
+    "runs.csv": "191632ab07f1a10bf9ee119fec713ec3a40f229537dc6caf0673cb98957cd439",
+    "summary.csv": "3ed27d52355578970028886d71717411b4f6a961c67114416c8214a5fd72001f",
+    "oracle_references.csv": "0079e167929f7cc311321b2f2817a32be84b06246d41daceb78eb81c9894a76b",
+    "event_catalogue.csv": "40f9cd25f90e255d68d92fa342510226d4d89a04e3cc49469efe45761cb25bae",
+    "paired_bootstrap.csv": "b89407d17a61849afb1357104c1d79e55d396d301b70caa02da14c4ff3d09511",
+    "holdout_risk_comparison.png": "ab0769edc15ba243a40530df63e6b815355b4c583af68bf350c4b733bc0e1e09"
+  }
+}

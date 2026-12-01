@@ -1,0 +1,4 @@
+topology,nodes,edges,eligible,simulated_candidate_paths,source_file,source_sha256,entries,targets,oracle_evaluations,oracle_coverage_subcalculations,oracle_points,oracle_hypervolume
+Aarnet,19,24,13,92,data/topologies/Aarnet_derived.json,7565347aa871ec65f4e76c5392002e893d5f7f005c0062548f60f8aa7f4562ac,"('0', '5', '11')","('9', '18', '6')",377,1404,3,0.353689419894325
+Geant2012,40,61,34,108,data/topologies/Geant2012_derived.json,bf2e50d416e9a369ecdcc8c474fb3ae1500e7565f520036b18a52f9661eb93d7,"('34', '32', '24')","('14', '31', '15')",6579,25687,3,0.3493501692153311
+Garr201201,61,75,55,108,data/topologies/Garr201201_derived.json,2234d2497b2901ea4d4ecd6e5c8cfe4453d8d00406cf2eb24cae57b9d6df53eb,"('0', '51', '1')","('48', '22', '45')",27775,109505,7,0.4408412737021541

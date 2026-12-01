@@ -1,0 +1,15 @@
+{
+  "method": "E03_degree",
+  "sensors": [
+    "10",
+    "4"
+  ],
+  "weighted_coverage": 0.6581906046816521,
+  "evaluations": 1,
+  "seed": null,
+  "sensors_labels": [
+    "Indianapolis",
+    "Sunnyvale"
+  ],
+  "weighted_coverage_percent": 65.81906
+}

@@ -1,0 +1,124 @@
+{
+  "name": "E11 submission preparation preflight",
+  "generated_at": "2026-11-18T13:51:10.254581+00:00",
+  "purpose": "Checks archived evidence and optional local student deliverables; not Moodle verification",
+  "counts": {
+    "PASS": 16,
+    "WARN": 2,
+    "LIMITATION": 1,
+    "PENDING": 3,
+    "FAIL": 0
+  },
+  "checks": [
+    {
+      "check": "Dataset attribution",
+      "status": "PASS",
+      "detail": "ATTRIBUTION.md"
+    },
+    {
+      "check": "E07 experiment summary",
+      "status": "PASS",
+      "detail": "results/E07_larger_topologies/summary.csv"
+    },
+    {
+      "check": "E07 experiment manifest",
+      "status": "PASS",
+      "detail": "results/E07_larger_topologies/manifest.json"
+    },
+    {
+      "check": "E08 parameter summary",
+      "status": "PASS",
+      "detail": "results/E08_parameter_sensitivity/summary.csv"
+    },
+    {
+      "check": "E09 confirmation summary",
+      "status": "PASS",
+      "detail": "results/E09_seed_robustness/summary.csv"
+    },
+    {
+      "check": "E09 sensor failure references",
+      "status": "PASS",
+      "detail": "results/E09_seed_robustness/deterministic_references.csv"
+    },
+    {
+      "check": "E09 paired comparisons",
+      "status": "PASS",
+      "detail": "results/E09_seed_robustness/paired_bootstrap.csv"
+    },
+    {
+      "check": "E10 audit record",
+      "status": "PASS",
+      "detail": "results/E10_evidence_audit/audit_manifest.json"
+    },
+    {
+      "check": "E11 report planning",
+      "status": "PASS",
+      "detail": "docs/E11_Final_Report_Worksheet.md"
+    },
+    {
+      "check": "E11 wiki planning",
+      "status": "PASS",
+      "detail": "wiki/E11_Wiki_Entry_Planner.md"
+    },
+    {
+      "check": "E11 video planning",
+      "status": "PASS",
+      "detail": "video/E11_Video_Storyboard.md"
+    },
+    {
+      "check": "Three E07 topologies",
+      "status": "PASS",
+      "detail": "Rows observed: 3"
+    },
+    {
+      "check": "E08 repeated-run data",
+      "status": "PASS",
+      "detail": "Rows observed: 1440 (archive reference 1440)"
+    },
+    {
+      "check": "E09 unused confirmation seeds",
+      "status": "PASS",
+      "detail": "390 runs; 30 unique seeds; expected 81805\u201381834"
+    },
+    {
+      "check": "E09 fixed evaluation budget",
+      "status": "PASS",
+      "detail": "Each E09 run must record 100 objective evaluations"
+    },
+    {
+      "check": "Nominal upper bounds",
+      "status": "PASS",
+      "detail": "Checks reported E07 averages do not exceed exact optimum"
+    },
+    {
+      "check": "Empirical flow-level IDS validation",
+      "status": "WARN",
+      "detail": "No labelled-flow IDS experiment recorded. E01\u2013E10 contain only simulated path coverage; run the optional E12 experiment on official CIC-IDS2017 files, or disclose this limitation."
+    },
+    {
+      "check": "Observed Topology Zoo-based sensor/IDS overlay",
+      "status": "WARN",
+      "detail": "No E13 measured overlay trace. Run the E13 runner with original Monday and Tuesday CIC-IDS2017 CSVs."
+    },
+    {
+      "check": "Live physical-network placement validation",
+      "status": "LIMITATION",
+      "detail": "NOT PERFORMED: historical AARNet/G\u00c9ANT/GARR deployments were not accessible or instrumented. E13 records localhost TCP relay telemetry and offline sensor alerts only. Actual field validation requires authorised live sensors, traffic traces, and operational IDS alerts; no field-performance claim is supported."
+    },
+    {
+      "check": "Student report PDF",
+      "status": "PENDING",
+      "detail": "No final student-authored PDF supplied; does not imply completion"
+    },
+    {
+      "check": "Student video",
+      "status": "PENDING",
+      "detail": "No student-recorded video supplied; target 3\u20135 minutes"
+    },
+    {
+      "check": "Weekly Moodle wiki",
+      "status": "PENDING",
+      "detail": "Cannot assess live Moodle entries without user evidence/export"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+step,selected_node,selected_label,marginal_gain,cumulative_coverage,cumulative_evaluations
+1,7,Kansas City,0.4872859070224783,0.4872859070224783,7
+2,2,Washington DC,0.21648639790232704,0.7037723049248054,13

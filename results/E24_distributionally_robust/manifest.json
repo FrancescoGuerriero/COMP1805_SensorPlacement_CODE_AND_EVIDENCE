@@ -1,0 +1,90 @@
+{
+  "experiment": "E24 distributionally robust scenario-probability uncertainty",
+  "topologies": [
+    {
+      "topology": "Aarnet",
+      "source_sha256": "7565347aa871ec65f4e76c5392002e893d5f7f005c0062548f60f8aa7f4562ac",
+      "eligible": 13,
+      "sensors": 3,
+      "exact_placements": 286,
+      "train_scenarios": 6,
+      "holdout_scenarios": 8
+    },
+    {
+      "topology": "Geant2012",
+      "source_sha256": "bf2e50d416e9a369ecdcc8c474fb3ae1500e7565f520036b18a52f9661eb93d7",
+      "eligible": 34,
+      "sensors": 2,
+      "exact_placements": 561,
+      "train_scenarios": 6,
+      "holdout_scenarios": 8
+    },
+    {
+      "topology": "Garr201201",
+      "source_sha256": "2234d2497b2901ea4d4ecd6e5c8cfe4453d8d00406cf2eb24cae57b9d6df53eb",
+      "eligible": 55,
+      "sensors": 2,
+      "exact_placements": 1485,
+      "train_scenarios": 6,
+      "holdout_scenarios": 8
+    }
+  ],
+  "runs_per_method_topology": 15,
+  "methods": [
+    "GA_uniform_r0",
+    "GA_uniform_r05",
+    "GA_uniform_r10",
+    "GA_uniform_r20",
+    "GA_bridge_r10",
+    "BPSO_uniform_r10",
+    "random_uniform_r10",
+    "GA_nominal_costmatched",
+    "BPSO_nominal_costmatched"
+  ],
+  "regimes": {
+    "uniform_r0": {
+      "centre": "uniform",
+      "radius": 0.0
+    },
+    "uniform_r05": {
+      "centre": "uniform",
+      "radius": 0.5
+    },
+    "uniform_r10": {
+      "centre": "uniform",
+      "radius": 1.0
+    },
+    "uniform_r20": {
+      "centre": "uniform",
+      "radius": 2.0
+    },
+    "bridge_r10": {
+      "centre": "bridge_focus",
+      "radius": 1.0
+    }
+  },
+  "event_seed": 72200,
+  "seed_start": 92400,
+  "candidate_budget": 100,
+  "population": 20,
+  "paths_per_pair": 12,
+  "bootstrap": 1000,
+  "oracle_limit": 5000,
+  "optimization_scenario_calls": 243000,
+  "run_count": 405,
+  "training_scenarios": 6,
+  "holdout_scenarios": 8,
+  "comparison_cost": "Each robust candidate evaluates 6 scenarios; nominal cost-matched evaluates 600 nominal candidates. Training exact references and holdout evaluation excluded from optimizer budgets.",
+  "uncertainty_set": "L1 ball {p >= 0, sum(p)=1, ||p-p0||_1<=radius} over 6 PREDEFINED training scenarios; not an empirical confidence region",
+  "holdout_use": "Evaluation only; no training or hyperparameter selection uses 8 holdout scenarios",
+  "physical_network_measurements": false,
+  "files_sha256": {
+    "runs.csv": "0dff33d674f2f5ef474fbce2eecca2d41ca84575084f6162603745924d631a11",
+    "summary.csv": "de892a598262cb39eb1c667e2f2f84f0dcd9c1651f302252f305cd6e3b8795f1",
+    "training_oracle.csv": "c38b79224be8105dfc2044580c1932775ed5c03cbc63ad5808b77f2e713d4b20",
+    "event_catalogue.csv": "75d637655046589e7ea2139f8097b7b38931bcdf5e47432b02c3332c849c9575",
+    "assumed_probabilities.csv": "28824360d17b9b8e6125b0fc9f3bdcef69a5bed90e2b081a2dc057fe01df6fd3",
+    "paired_bootstrap.csv": "2deaafc5e354fdb547d7ea77a14184276c5f880faa269dc720b7ad9edacaef3d",
+    "distributional_sensitivity.png": "5fc008a05a9b3b869242b153d7604b8627be6ecf1beec540f29fdaff00839ebb"
+  }
+}

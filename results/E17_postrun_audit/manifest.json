@@ -1,0 +1,32 @@
+{
+  "experiment_id": "E17_descriptive_postrun_audit",
+  "new_model_training": false,
+  "new_independent_evaluation": false,
+  "test_threshold_changed": false,
+  "source": "verified E16 user-generated experiment results",
+  "source_e16_detector_sha256": "04f5b992ae1feed91c57d6289f1369d767c9f6a04d22bb60feffbba0d159a9f8",
+  "source_e16_iforest_sha256": "b8c68007c8523f90aee5910feccbe54ab7457ad39a6c0ed5a13f671cfdb9f7e0",
+  "source_e16_overlay_sha256": "7e7c1ce23aad01d6f1d132d1ae0aa292b183176fa215772d18c0b1e04061d6b8",
+  "input_CIC_dataset_not_redistributed": true,
+  "physical_network_validation": false,
+  "pairing_assumption": "Same 100 sampled malicious flow IDs and same emulator routes across placements",
+  "bootstrap_scope": "Resampling the observed flow sample only; not network topologies or attack families",
+  "class_breakdown_performed": true,
+  "bootstrap_repeats": 2000,
+  "files_sha256": {
+    "day_shift.csv": "a513228588767e0b751cf13632f53c4e31f994aa8afd1ed1a1377da79eb504f7",
+    "per_file_metrics_verified.csv": "c787ec337edef85c2034ea23992801dcf95b094842aebeec2c39bed47a1c511e",
+    "matched_friday_comparison.csv": "1583c35f4d124b3a68e10d7c82b59c9b9360b835f26608d0d66073c0d3aabedc",
+    "overlay_failure_decomposition.csv": "aa0a9639c3b57dcfa0e8c4ff420fc2792e11869c483825ca995c7e3ef7e59c2f",
+    "paired_placement_intervals.csv": "0b690c819cad2a8744ab32f8aec446936487c7b399adf17b79f5d21cd258484d",
+    "per_attack_label_detection.csv": "8a4367b4197d5c020d2ad29d69ecc32c38ba34decc4bfdd6ff1761978ef70100",
+    "e17_diagnostic.png": "76b72add6999d2e9351129b0e9bdc936d1f43b7cafdedef9301dc9a558975c58"
+  },
+  "generated_utc": "2026-11-18T22:29:37.887291+00:00",
+  "cautions": [
+    "Thursday/Friday contain different attack families and attack prevalence",
+    "Friday has been inspected; all additional analyses are descriptive not a new hold-out",
+    "Equal flow samples and synthetic shortest-path routes do not represent live network deployment",
+    "CIC-IDS2017 uses controlled historical traffic; dataset authenticity requires independent provenance check"
+  ]
+}

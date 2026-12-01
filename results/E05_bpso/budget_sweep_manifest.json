@@ -1,0 +1,33 @@
+{
+  "experiment": "E05 budget sensitivity pilot",
+  "topology": "/mnt/data/work1805/COMP1805_SensorPlacement/data/topologies/Abilene_derived.json",
+  "entries": [
+    "3",
+    "0"
+  ],
+  "targets": [
+    "9",
+    "8"
+  ],
+  "sensor_budget": 2,
+  "paths": 23,
+  "runs": 30,
+  "seed_base": 1805,
+  "swarm_size": 8,
+  "evaluation_budgets": [
+    8,
+    13,
+    20,
+    40,
+    100,
+    400
+  ],
+  "random_reference": "best of the same number of independently sampled feasible placements",
+  "exact_optimum": 0.7037723049248054,
+  "limitations": [
+    "Abilene has only a small discrete feasible space; budget saturation is expected",
+    "BPSO and random runs share seed integers, not necessarily matched RNG streams",
+    "BPSO begins with a swarm of fixed size; under small budgets, initialization dominates",
+    "Attacker paths and weights are simulated; not observed attack detection"
+  ]
+}

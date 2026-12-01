@@ -1,0 +1,147 @@
+{
+  "experiment": "E08 one-factor-at-a-time parameter sensitivity",
+  "parameters": {
+    "runs": 30,
+    "evaluations": 100,
+    "seed": 1805,
+    "max_paths_per_pair": 8,
+    "topologies": [
+      "Aarnet",
+      "Geant2012",
+      "Garr201201"
+    ],
+    "output_root": "/mnt/data/COMP1805_E08_build/results/E08_parameter_sensitivity"
+  },
+  "seed_schedule": [
+    1805,
+    1806,
+    1807,
+    1808,
+    1809,
+    1810,
+    1811,
+    1812,
+    1813,
+    1814,
+    1815,
+    1816,
+    1817,
+    1818,
+    1819,
+    1820,
+    1821,
+    1822,
+    1823,
+    1824,
+    1825,
+    1826,
+    1827,
+    1828,
+    1829,
+    1830,
+    1831,
+    1832,
+    1833,
+    1834
+  ],
+  "topologies": [
+    {
+      "topology": "Aarnet",
+      "nodes": 19,
+      "edges": 24,
+      "eligible": 13,
+      "sensor_budget": 3,
+      "paths": 64,
+      "feasible_placements": 286,
+      "dataset_sha256": "7565347aa871ec65f4e76c5392002e893d5f7f005c0062548f60f8aa7f4562ac",
+      "source": {
+        "name": "Aarnet",
+        "source": "https://github.com/mroughan/InternetTopologyZoo/blob/main/graphml/Aarnet.graphml",
+        "upstream_github_blob_sha": "eae22a33e22e504c327a9710fc0325ae0f577b65",
+        "source_type": "Internet Topology Zoo, historic operator connectivity",
+        "transformation": "GraphML node IDs, labels, edges retained as undirected simple graph; parallel links collapsed; unsupported attributes omitted",
+        "original_node_count": 19,
+        "original_edge_records": 24,
+        "component_sizes": [
+          19
+        ]
+      },
+      "path_rule": "first 8 shortest SIMPLE paths per entry-target pair",
+      "weight_rule": "equal weight per entry-target pair; within each pair inverse(1 + additional hops); normalized",
+      "exact_optimum": 0.8917334411374249,
+      "greedy_coverage": 0.8917334411374249
+    },
+    {
+      "topology": "Geant2012",
+      "nodes": 40,
+      "edges": 61,
+      "eligible": 34,
+      "sensor_budget": 2,
+      "paths": 72,
+      "feasible_placements": 561,
+      "dataset_sha256": "bf2e50d416e9a369ecdcc8c474fb3ae1500e7565f520036b18a52f9661eb93d7",
+      "source": {
+        "name": "Geant2012",
+        "source": "https://github.com/mroughan/InternetTopologyZoo/blob/main/graphml/Geant2012.graphml",
+        "upstream_github_blob_sha": "a61eb6798dae90a000ed2f64a43241a075b05ed3",
+        "source_type": "Internet Topology Zoo, historic operator connectivity",
+        "transformation": "GraphML node IDs, labels, edges retained as undirected simple graph; parallel links collapsed; unsupported attributes omitted",
+        "original_node_count": 40,
+        "original_edge_records": 61,
+        "component_sizes": [
+          40
+        ]
+      },
+      "path_rule": "first 8 shortest SIMPLE paths per entry-target pair",
+      "weight_rule": "equal weight per entry-target pair; within each pair inverse(1 + additional hops); normalized",
+      "exact_optimum": 0.8843304843304843,
+      "greedy_coverage": 0.8843304843304843
+    },
+    {
+      "topology": "Garr201201",
+      "nodes": 61,
+      "edges": 75,
+      "eligible": 55,
+      "sensor_budget": 2,
+      "paths": 72,
+      "feasible_placements": 1485,
+      "dataset_sha256": "2234d2497b2901ea4d4ecd6e5c8cfe4453d8d00406cf2eb24cae57b9d6df53eb",
+      "source": {
+        "name": "Garr201201",
+        "source": "https://github.com/mroughan/InternetTopologyZoo/blob/main/graphml/Garr201201.graphml",
+        "upstream_github_blob_sha": "9d6bc6036f9c47f25b0d6dbc0444dd548fc2d87d",
+        "source_type": "Internet Topology Zoo, historic operator connectivity",
+        "transformation": "GraphML node IDs, labels, edges retained as undirected simple graph; parallel links collapsed; unsupported attributes omitted",
+        "original_node_count": 61,
+        "original_edge_records": 89,
+        "component_sizes": [
+          61
+        ]
+      },
+      "path_rule": "first 8 shortest SIMPLE paths per entry-target pair",
+      "weight_rule": "equal weight per entry-target pair; within each pair inverse(1 + additional hops); normalized",
+      "exact_optimum": 0.9344763744667149,
+      "greedy_coverage": 0.9344763744667149
+    }
+  ],
+  "total_unique_runs": 1440,
+  "total_fitness_calls": 144000,
+  "shared_reference_note": "Reference configs are executed once per topology/seed and reused in each parameter-group summary; do not count reused baselines as extra independent samples.",
+  "evaluation_definition": "One actual weighted-coverage call including initial population and repeated candidate placements; GA elites reuse cached fitness.",
+  "comparison_design": "One factor at a time (OFAT) with fixed 100 evaluations and 30 seeds; no interaction analysis and no inferential superiority claim.",
+  "e07_reference_cross_check": {
+    "performed": true,
+    "checked_reference_runs": 180,
+    "matches": true
+  },
+  "caveats": [
+    "Real historical network connections, hypothetical entry and target roles and simulated weighted attack paths.",
+    "The sensor-count budget is fixed, not a monetary deployment cost.",
+    "Independent seeds are paired by index for exploratory differences, not identical stochastic trajectories.",
+    "The same networks and seeds are used for parameter exploration: best settings require independent hold-out confirmation before any generalisation claim.",
+    "Repeated candidates count toward the objective-evaluation budget; unreported internal overhead may differ.",
+    "GA and BPSO have different repair mechanisms; observed differences are not solely caused by nominal parameter values.",
+    "Exploratory normal-approximation confidence intervals do not correct for multiple comparisons.",
+    "The chosen path weights and k can make the objective saturate; interpret algorithm comparisons with a strong greedy/exact baseline."
+  ]
+}

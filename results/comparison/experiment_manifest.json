@@ -1,0 +1,111 @@
+{
+  "experiment": "E02\u2013E04 baseline comparison; E05/E06 evolutionary algorithms not included",
+  "topology_input": "data/topologies/Abilene_derived.json",
+  "topology_sha256": "a10e34eacd5b53480a79fc49cbc39f8ef6129780e5b87dcb6dc7d9df95a3b899",
+  "provenance": {
+    "name": "Abilene",
+    "source_network_date": "2005_02",
+    "source": "Internet Topology Zoo (Knight et al., 2011)",
+    "source_file": "https://raw.githubusercontent.com/mroughan/InternetTopologyZoo/main/graphml/Abilene.graphml",
+    "license": "CC BY 4.0",
+    "transformation": "Node labels, coordinates and undirected links transcribed to compact JSON; no security observations included."
+  },
+  "graph_nodes": 11,
+  "graph_edges": 14,
+  "sensor_budget": 2,
+  "eligible_locations": [
+    "Chicago",
+    "Indianapolis",
+    "Washington DC",
+    "Sunnyvale",
+    "Los Angeles",
+    "Denver",
+    "Kansas City"
+  ],
+  "simulated_entry_points": [
+    "Seattle",
+    "New York"
+  ],
+  "simulated_protected_assets": [
+    "Atlanta",
+    "Houston"
+  ],
+  "simulated_path_count": 23,
+  "path_generation_rule": "first 6 shortest SIMPLE paths per entry-target pair",
+  "path_weight_rule": "equal weight per entry-target pair; within each pair inverse(1 + additional hops); normalized",
+  "objective": "maximize weighted share of hypothetical paths intersected by \u22651 chosen eligible node",
+  "constraints": "exactly k sensors; entry/asset nodes excluded; unit sensor costs",
+  "random_seed_base": 1805,
+  "random_repetitions": 30,
+  "random_search_objective_evaluations_per_run": 13,
+  "results": {
+    "degree": {
+      "method": "E03_degree",
+      "sensors": [
+        "10",
+        "4"
+      ],
+      "weighted_coverage": 0.6581906046816521,
+      "evaluations": 1,
+      "seed": null,
+      "sensors_labels": [
+        "Indianapolis",
+        "Sunnyvale"
+      ],
+      "weighted_coverage_percent": 65.81906
+    },
+    "greedy": {
+      "method": "E04_greedy",
+      "sensors": [
+        "2",
+        "7"
+      ],
+      "weighted_coverage": 0.7037723049248054,
+      "evaluations": 13,
+      "seed": null,
+      "sensors_labels": [
+        "Washington DC",
+        "Kansas City"
+      ],
+      "weighted_coverage_percent": 70.37723
+    },
+    "exact_optimum": {
+      "method": "small_graph_exact_oracle",
+      "sensors": [
+        "2",
+        "7"
+      ],
+      "weighted_coverage": 0.7037723049248054,
+      "evaluations": 21,
+      "seed": null,
+      "sensors_labels": [
+        "Washington DC",
+        "Kansas City"
+      ],
+      "weighted_coverage_percent": 70.37723
+    },
+    "random_single": {
+      "n": 30,
+      "mean": 0.5819879659907329,
+      "sample_sd": 0.09193318780606771,
+      "median": 0.5955291059736418,
+      "minimum": 0.3630020910668506,
+      "maximum": 0.7037723049248054
+    },
+    "random_search_equal_budget": {
+      "n": 30,
+      "mean": 0.6965396400722599,
+      "sample_sd": 0.009805593787633281,
+      "median": 0.7037723049248054,
+      "minimum": 0.6752704031465093,
+      "maximum": 0.7037723049248054
+    }
+  },
+  "limitations": [
+    "Topology connectivity is real; entry/asset roles, paths and weights are simulated",
+    "Coverage means path interception opportunity, not observed IDS detection probability",
+    "The exact oracle is valid only for small feasible combination counts",
+    "Random and heuristics differ in objective evaluations; equal-budget random search is reported separately",
+    "Degree heuristic is topology-only and ignores path weights"
+  ]
+}

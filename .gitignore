@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+# External data must not be redistributed or committed
+data/cicids2017/*.csv
+# E12/E13 original CIC-IDS2017 archives/CSVs, including nested MachineLearningCSV/.
+# Do not commit downloaded labelled traffic datasets or their MD5 sidecars.
+data/cicids2017/**
+!data/cicids2017/README.md
+# E16 trained classifiers can be large and are produced only from local data.
+results/E16_supervised_ids/model.joblib
+.env
+.env.*
+!*.env.example

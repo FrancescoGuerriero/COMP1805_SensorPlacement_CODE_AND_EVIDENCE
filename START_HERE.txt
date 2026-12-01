@@ -1,0 +1,13 @@
+COMP1805 SensorPlacement — Code and Evidence Submission
+
+INCLUDED: src/, scripts/, tests/, topology data, locally available CIC-IDS2017 data,
+results/, figures (including docs/figures/), experiment documentation and optional caches.
+EXCLUDED: report/, video/, wiki/, environments, Git metadata, private configuration.
+
+To test:
+  python -m pip install -r requirements.txt
+  python -m pytest -q
+For E25 validation:
+  python scripts/run_e25_evidence_check.py
+CIC-IDS2017 CSV files are included only when present in the source directory.
+Measured IDS performance and simulated graph coverage must be interpreted separately.
