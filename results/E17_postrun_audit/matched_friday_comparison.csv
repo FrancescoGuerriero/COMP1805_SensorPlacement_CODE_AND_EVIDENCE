@@ -1,0 +1,6 @@
+metric,supervised_RF,unsupervised_IF,RF_minus_IF,units
+attack_recall,0.4628880359126826,0.28212707191881575,0.18076096399386687,fraction (multiply by 100 for percentage points)
+false_positive_rate,0.031231747288340952,0.09331630953702676,-0.062084562248685804,fraction (multiply by 100 for percentage points)
+precision,0.9117801457604702,0.6782801890560511,0.23349995670441903,fraction (multiply by 100 for percentage points)
+f1,0.6140421761148939,0.3985001185532109,0.215542057561683,fraction (multiply by 100 for percentage points)
+roc_auc,0.9159969162395066,0.6626478991877681,0.2533490170517385,AUC

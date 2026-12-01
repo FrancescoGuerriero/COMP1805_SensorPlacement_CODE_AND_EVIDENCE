@@ -1,0 +1,85 @@
+{
+  "experiment_id": "E13_observed_tcp_overlay",
+  "status": "measured_localhost_overlay_using_labelled_CIC_flow_features",
+  "evidence_scope": "emulated Topology Zoo graph using localhost TCP forwarders; NOT provider network validation",
+  "source_dataset": "CIC-IDS2017 Monday/Tuesday labelled CSV",
+  "train_file": "C:\\Users\\Francesco\\CourseWorks\\COMP1805\\COMP1805_SensorPlacement\\data\\cicids2017\\MachineLearningCSV\\MachineLearningCVE\\Monday-WorkingHours.pcap_ISCX.csv",
+  "eval_file": "C:\\Users\\Francesco\\CourseWorks\\COMP1805\\COMP1805_SensorPlacement\\data\\cicids2017\\MachineLearningCSV\\MachineLearningCVE\\Tuesday-WorkingHours.pcap_ISCX.csv",
+  "train_sha256": "852c4beb34eda186f32561fa79df7a0747e92e1a6535b01270820dd9ffe17f34",
+  "eval_sha256": "52b8692ae8c7d2ed04671fe2b98335693c0a92c7ab157d8c8b534d6523080851",
+  "labels_sent_in_tcp_frames": false,
+  "transport": "real localhost TCP connections, application-layer flow-feature JSON frames (NOT replayed original packets)",
+  "routing_policy": "networkx unweighted shortest path, independent of E07 weighted path scenarios",
+  "detector": "isolation forest fitted ONLY on Monday benign features, calibrated on Monday benign",
+  "detection_mode": "offline anomaly scoring on telemetry observed by selected virtual sensors",
+  "calibrated_threshold": -0.04128796840216076,
+  "feature_names": [
+    "Destination Port",
+    "Flow Duration",
+    "Total Fwd Packets",
+    "Total Backward Packets",
+    "Total Length of Fwd Packets",
+    "Total Length of Bwd Packets",
+    "Fwd Packet Length Mean",
+    "Bwd Packet Length Mean",
+    "Flow Bytes/s",
+    "Flow Packets/s",
+    "SYN Flag Count",
+    "ACK Flag Count",
+    "Packet Length Mean",
+    "Average Packet Size",
+    "Down/Up Ratio",
+    "Active Mean",
+    "Idle Mean"
+  ],
+  "flow_count": 200,
+  "flows_per_class": 100,
+  "seed": 131805,
+  "placement_seed": 81805,
+  "per_topology": {
+    "Aarnet": {
+      "flows_delivered": 200,
+      "hop_receipts": 1079,
+      "observed_sensor_messages": 1088,
+      "sha256": {
+        "hop_observations.csv": "9866e3ceb148eefa46dece49fcb51d5f4a203a1a692c3b778996aed0eac77a00",
+        "sensor_observations_and_alerts.csv": "a9b1a0e7265e7a98d895c44a0e9e4197ff7f44337f72a5dfabf1152ee655873a",
+        "per_flow_results.csv": "09d5df07b39bcda14acaef212f4f4e7b245d8efa485f9648099a8fdb5890362d",
+        "summary.csv": "2c4c7ae3d1287618618a8f12600a854d532db23a341fc893c7c12dddce49c585",
+        "route_manifest.json": "8a5ff5ec5bd7d2491e41cf4308528d75220cb75e9fd535fe78a6f77132a43ad1"
+      }
+    },
+    "Geant2012": {
+      "flows_delivered": 200,
+      "hop_receipts": 1013,
+      "observed_sensor_messages": 504,
+      "sha256": {
+        "hop_observations.csv": "40e41f37fca1601c68f377465c7f290c391e133df3eb9dc8f8d79c409c263558",
+        "sensor_observations_and_alerts.csv": "81a9fca09498033266ea7a33534b30378148724a02cbd9e452af3ec080c7f457",
+        "per_flow_results.csv": "8aaadc4dd32e0fd8763cb440a8e22b27c269584340a9ffdddc20a75f11fa4749",
+        "summary.csv": "e2d4c3155850a28f61ebdf49608c12d5651baca983021f21ecad1cef873afdc7",
+        "route_manifest.json": "f89f01538782719068aad3b95c97f87ed27692391ad6e3ee71a76e6541429fb6"
+      }
+    },
+    "Garr201201": {
+      "flows_delivered": 200,
+      "hop_receipts": 1118,
+      "observed_sensor_messages": 736,
+      "sha256": {
+        "hop_observations.csv": "e09dbbd0b2487fa2e4d7af28ed39f7dfbf203ee5f1e80ea1db6c8ad12690a1b4",
+        "sensor_observations_and_alerts.csv": "9d6bc56312ea54ad2118635554fef6f16815657c907070a98700e6ef1f0e4071",
+        "per_flow_results.csv": "2491192fa28f19b5714ea30cd76a056fa273c474df3ac2fd89e92246b965e6c2",
+        "summary.csv": "cc9f667c99d1ca1e98ed736901b082da876570ad011fe7d43915bffb5b205ec6",
+        "route_manifest.json": "89ef9a223101c314c7c33269614d48fef0b94088908a29a3bad4895e6ca23b14"
+      }
+    }
+  },
+  "physical_topology_validation": false,
+  "source_authenticity": "user-provided CIC CSVs; recorded hashes are repeatability checks, not institutional authenticity certification",
+  "timestamp_utc": "2026-11-18T14:08:05.731039+00:00",
+  "top_level_sha256": {
+    "summary.csv": "88922661902227bc2bf0264d339260a3b7aa1c84cf0753b797a7c93b98eb4c9c",
+    "attack_visibility.png": "50caca77516f954f9ccae9fa78d043b35366997ea33e708754122e23d592d538",
+    "attack_recall.png": "d0ea10cc1e708055f347bfc185377b5945bcae7d90d9e190866e35e2c5e3723f"
+  }
+}

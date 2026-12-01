@@ -1,0 +1,72 @@
+{
+  "experiment": "E25 new topology and new event external-protocol stress test",
+  "topologies": [
+    {
+      "topology": "Nsfnet",
+      "source_sha256": "4a2a355bf08ce70566a90c4b7b2a7d067b5ee8af18065dcb53334fa3e47627de",
+      "upstream_blob_sha": "40686c419bb701e36709c91b71e35d3fa4bc47be",
+      "nodes": 13,
+      "links": 15,
+      "eligible": 7,
+      "k": 2,
+      "placements": 21,
+      "train_scenarios": 6,
+      "test_scenarios": 8
+    },
+    {
+      "topology": "Canerie",
+      "source_sha256": "c80e64985f5e189b1183a429374ce3dd7d9b8db1902dd7d68a09a1de27218930",
+      "upstream_blob_sha": "22610294be2b28b0d699697d5159a81ac134e95f",
+      "nodes": 32,
+      "links": 41,
+      "eligible": 26,
+      "k": 2,
+      "placements": 325,
+      "train_scenarios": 6,
+      "test_scenarios": 8
+    },
+    {
+      "topology": "Janetbackbone",
+      "source_sha256": "b15f2135ab718b7a379bfc4f71a5be38df11cff2d02517fc353713694df6b370",
+      "upstream_blob_sha": "cb7e0c2f636e81a431d4ab9022fbf7c5aca14b96",
+      "nodes": 29,
+      "links": 45,
+      "eligible": 23,
+      "k": 2,
+      "placements": 253,
+      "train_scenarios": 6,
+      "test_scenarios": 8
+    }
+  ],
+  "runs_per_method_per_topology": 15,
+  "methods": [
+    "GA_r0",
+    "GA_r1",
+    "BPSO_r1",
+    "random_r1",
+    "GA_nominal_costmatched"
+  ],
+  "event_seed": 72500,
+  "seed_start": 92500,
+  "paths_per_pair": 12,
+  "candidate_budget": 100,
+  "population": 20,
+  "oracle_limit": 2000,
+  "bootstrap_repetitions": 1000,
+  "run_count": 225,
+  "optimisation_scenario_calls": 135000,
+  "training_scenarios_per_topology": 6,
+  "test_scenarios_per_topology": 8,
+  "separation": "No E22-E24 topologies or disruption lists used. Six fixed E25 development scenarios versus eight distinct heldout E25 scenarios per new network.",
+  "limitations": "This tests algorithmic protocol portability, not cross-topology reuse of sensor nodes. Outcomes remain hypothetical; heldout network models do not prove field deployment.",
+  "training_regimes": "uniform expectation (rho=0), uniform L1 robust rho=1, and nominal coverage cost-matched",
+  "raw_cost_note": "Each 100-evaluation robust run scores 6 conditions; nominal costmatch scores 600 nominal candidates. Exact enumeration and heldout evaluation are excluded.",
+  "files_sha256": {
+    "runs.csv": "4407c4bae7731f844550f7def896f0a0dfa747814411bf6504c1dff0ab88d4fe",
+    "summary.csv": "eb0f5a1a76fed2edc083d4844aae1bdbb4f409f5ee99fc388c40cdfe52965c1b",
+    "exact_training_references.csv": "f10ddcc5a0c36b0f86f6fc78198e6e27b38f8eb58d723fa00e9cb6ae003cd101",
+    "event_catalogue.csv": "fd0828bf746cc8d346389d1197a1d9b86044a955406ffd366fd87c60159b3b6c",
+    "paired_bootstrap.csv": "fc0039f27fe2d65150fe39366f2aa724b8c862cdd11bce064cb59c5417f46326",
+    "ood_generalisation.png": "462cdcd11176ffee84a4a5704ea63ca28c9a06416c704447dd4e6bc920ae6077"
+  }
+}

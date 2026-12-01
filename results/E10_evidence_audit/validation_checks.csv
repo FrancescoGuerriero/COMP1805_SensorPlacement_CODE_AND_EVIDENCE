@@ -1,0 +1,30 @@
+check,result,detail
+input_E07,PASS,results/E07_larger_topologies/summary.csv
+input_E08,PASS,results/E08_parameter_sensitivity/summary.csv
+input_E09_RUNS,PASS,results/E09_seed_robustness/runs.csv
+input_E09_SUMMARY,PASS,results/E09_seed_robustness/summary.csv
+input_E09_MANIFEST,PASS,results/E09_seed_robustness/manifest.json
+input_E09_EXACT,PASS,results/E09_seed_robustness/deterministic_references.csv
+input_E09_BOOTSTRAP,PASS,results/E09_seed_robustness/paired_bootstrap.csv
+all_topologies_present,PASS,"E07=['Aarnet', 'Garr201201', 'Geant2012']; E09=['Aarnet', 'Garr201201', 'Geant2012']"
+E08_reference_matches_E07,PASS,21 repeated reference rows; differences=[]
+E09_seeds_not_used_in_discovery,PASS,30 unique confirmation seeds; 0 overlap
+E09_seeds_match_manifest,PASS,manifest: 30 seeds; raw E09: 30 seeds
+E09_run_counts_match_summary,PASS,390 raw rows; 13 network/method groups; 390 declared rows
+E09_budget_match,PASS,100 recorded evaluations per stochastic run
+E09_total_fitness_calls,PASS,raw=39000; manifest=39000
+E09_sensor_failure_monotonicity,PASS,Failure coverage must not exceed normal coverage under the fixed path-union model
+E09_summary_recomputes_from_raw_rows,PASS,26 aggregate metrics rechecked; mismatches=[]
+exact_references_bound_stochastic_results,PASS,"Greedy, exact and observed stochastic runs crosschecked; problems=[]"
+bootstrap_paired_results_present,PASS,20 exploratory paired comparisons; not multiplicity-corrected
+E09_paired_effect_means_recompute,PASS,20 paired comparisons rechecked; mismatches=[]
+topology_file_Aarnet,PASS,Aarnet: SHA-256 of archived derived topology; Aarnet_derived.json
+exact_oracle_available_Aarnet,PASS,286 feasible placements; exhaustive reference obtainable
+topology_file_Geant2012,PASS,Geant2012: SHA-256 of archived derived topology; Geant2012_derived.json
+exact_oracle_available_Geant2012,PASS,561 feasible placements; exhaustive reference obtainable
+topology_file_Garr201201,PASS,Garr201201: SHA-256 of archived derived topology; Garr201201_derived.json
+exact_oracle_available_Garr201201,PASS,1485 feasible placements; exhaustive reference obtainable
+CAUTION_independent_seeds_not_independent_networks,WARN,"E09 seeds are unseen, but all network topology and attack-path assumptions are reused"
+CAUTION_simulated_coverage_not_IDS_accuracy,WARN,"Objective measures weighted path intersection, not actual cyber intrusion detection"
+CAUTION_E08_multiple_parameter_comparisons,WARN,Exploratory parameter comparisons require cautious interpretation; E09 is limited confirmation
+CAUTION_exact_search_tractable,WARN,"All three larger instances still contain <=1,485 feasible placements; greedy achieved nominal optimum"

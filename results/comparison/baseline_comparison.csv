@@ -1,0 +1,6 @@
+method,runs,mean_coverage,sample_sd,evaluations_per_run
+E02_random_single,30,0.5819879659907329,0.09193318780606771,1
+E02_random_search_equal_budget,30,0.6965396400722599,0.009805593787633281,13
+E03_degree,1,0.6581906046816521,,1
+E04_greedy,1,0.7037723049248054,,13
+small_graph_exact_oracle,1,0.7037723049248054,,21

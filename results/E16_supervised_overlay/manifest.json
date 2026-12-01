@@ -1,0 +1,81 @@
+{
+  "experiment_id": "E16_supervised_observed_overlay",
+  "status": "measured_localhost_overlay_with_friday_flow_features",
+  "model_manifest_sha256": "04f5b992ae1feed91c57d6289f1369d767c9f6a04d22bb60feffbba0d159a9f8",
+  "model_sha256": "7d9b2f78cdae2939e9c3a671c73556f82f5914f6a1c5dee040aaa7701fa253bb",
+  "friday_source_sha256": {
+    "C:\\Users\\Francesco\\CourseWorks\\COMP1805\\COMP1805_SensorPlacement\\data\\cicids2017\\MachineLearningCSV\\MachineLearningCVE\\Friday-WorkingHours-Morning.pcap_ISCX.csv": "53a41c24d570ea83b7ac55b2e94df94e7a8216aeb80a2af0246b6bc8bb543000",
+    "C:\\Users\\Francesco\\CourseWorks\\COMP1805\\COMP1805_SensorPlacement\\data\\cicids2017\\MachineLearningCSV\\MachineLearningCVE\\Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv": "ca1824c51bfbb7b3c72290a11be04366ba8815878c6a1cc5c44cb1cee269e99b",
+    "C:\\Users\\Francesco\\CourseWorks\\COMP1805\\COMP1805_SensorPlacement\\data\\cicids2017\\MachineLearningCSV\\MachineLearningCVE\\Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv": "6ff1580f5f81c0ae28a26f7631721018577f5f7c5e0feac28b795fcfe7b411ee"
+  },
+  "flow_source_counts": {
+    "BENIGN": 414322,
+    "ATTACK": 288923
+  },
+  "features": [
+    "Destination Port",
+    "Flow Duration",
+    "Total Fwd Packets",
+    "Total Backward Packets",
+    "Total Length of Fwd Packets",
+    "Total Length of Bwd Packets",
+    "Fwd Packet Length Mean",
+    "Bwd Packet Length Mean",
+    "Flow Bytes/s",
+    "Flow Packets/s",
+    "SYN Flag Count",
+    "ACK Flag Count",
+    "Packet Length Mean",
+    "Average Packet Size",
+    "Down/Up Ratio",
+    "Active Mean",
+    "Idle Mean"
+  ],
+  "threshold": 0.08473278233429632,
+  "flows_per_class": 100,
+  "flow_count": 200,
+  "seed": 161806,
+  "placement_seed": 81805,
+  "routing": "unweighted shortest paths between synthetic entry/target nodes",
+  "labels_sent_in_frames": false,
+  "physical_network_validation": false,
+  "per_topology": {
+    "Aarnet": {
+      "flows_delivered": 200,
+      "hop_receipts": 1067,
+      "sha256": {
+        "hop_observations.csv": "59fc4dc9a3a9926786c6d900b03a603937bfcaf5803d9ac645738b288c4fdc73",
+        "sensor_observations_and_alerts.csv": "02c5ac7845120c50445cb3d412d08db31debf318c82c6e991e0e03afc9c86421",
+        "per_flow_results.csv": "45660c737029f9ce6d79c4b0e5ae0d68e175578155da3d7050c39e8b99f9cf82",
+        "summary.csv": "dcd55594625767bb219832b4598c04350a9c133828689e6a4ce7b727d8580cf9",
+        "route_manifest.json": "b105143b3f2b7a8a9256fcebd12adeb9e12e86772b20b36aee5cef4815f545ba"
+      }
+    },
+    "Geant2012": {
+      "flows_delivered": 200,
+      "hop_receipts": 1028,
+      "sha256": {
+        "hop_observations.csv": "8a69b0cf731f772dcd6d8ccf17648d75083f17e9b4f979c447f8a6520b5f9565",
+        "sensor_observations_and_alerts.csv": "b9e3e9c1bd3ad44925cabd0f714ae6fd15035c284c712470466c917d74c4e8fb",
+        "per_flow_results.csv": "224aa75eec58705f76fbcaaffb2f2e7e5dc363b7c4e812d8bf63106bd7418f2b",
+        "summary.csv": "e0dd36938b3918c6f5862b7ed846fdc2b9c9c569cf23790439a9b6b47a35d447",
+        "route_manifest.json": "7862206504a474fde74bcc560dc2439039990481115f53466e1858030d583d36"
+      }
+    },
+    "Garr201201": {
+      "flows_delivered": 200,
+      "hop_receipts": 1122,
+      "sha256": {
+        "hop_observations.csv": "c371d9acbb42eb31be9989bbe04c6a47616dbd8ee30a4b002086c049d25b8dd8",
+        "sensor_observations_and_alerts.csv": "a5728c83ef68bf5cd76dc6776557505f53f04698d2e6a73a54a21e0b587c1c40",
+        "per_flow_results.csv": "2a36ac28b37b0ce4088f3446dad4bfbd077f665ed08cf24364327ce6aa460e3d",
+        "summary.csv": "5a9a52f373b2a524d95b7a3f15f9fa8632f52a374f0bf33f7ed5bb32fc373c05",
+        "route_manifest.json": "626e868a2062bcac510f36655b99aa56baee65e8c099c56996ff3dd8645fc58d"
+      }
+    }
+  },
+  "created_at_utc": "2026-11-18T18:47:48.868733+00:00",
+  "scope_warning": "LOCAL TCP flow-feature replay only; no physical network, PCAP routing, or real historic provider IDS",
+  "summary_sha256": "79a56a6febf6d4a3c08600d77139a36b64ad0a6f3fdcdd3aefcddfce82cff835",
+  "plot_sha256": "a3bdcecdba7d690ba650df24d11b972bd20c0427b9105ee096ae4cd5e0594fec"
+}
