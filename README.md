@@ -210,9 +210,6 @@ COMP1805_SensorPlacement/
 ├── tests/                             # Unit / validation checks
 ├── docs/                              # Stage-specific methodology and caveats
 ├── results/                           # Generated experiment outputs
-├── report/                            # Working drafts and figures
-├── video/                             # Working presentation script
-├── wiki/                              # Example wiki content
 ├── requirements.txt
 ├── setup.sh
 └── README.md
