@@ -195,11 +195,7 @@ The following paths are documented in the uploaded README; check the local check
 | `results/E24_distributionally_robust/` | Distributionally robust results |
 | `results/E25_out_of_distribution/` | E25 external-topology generalisation results; `ood_generalisation.png` |
 | `report/figures/` | Report-ready figures documented for E25 |
-| `report/COMP1805_Complete_Experimental_Research_Dossier.{docx,pdf,md}` | Long-form illustrated **working dossier** |
-| `report/latex/COMP1805_Report_Working_Draft.tex` | Short LaTeX **editorial draft**, not the lecturer's original template |
-| `references.bib` | Research bibliography |
-| `video/COMP1805_E01-E25_Four_Minute_Video_Script.md` | Working presentation script |
-| `wiki/COMP1805_E25_Weekly_Wiki_Entry.md` | E25 wiki example |
+| `report/COMP1805_Complete_Experimental_Research_Dossier.{docx,pdf,md}` | Long-form illustrated **working 
 
 Recommended reading order: [`E16_START_HERE.md`](E16_START_HERE.md), [`E18_START_HERE.md`](E18_START_HERE.md), [`E20_START_HERE.md`](E20_START_HERE.md), [`E21_START_HERE.md`](E21_START_HERE.md), [`E22_START_HERE.md`](E22_START_HERE.md), [`E23_START_HERE.md`](E23_START_HERE.md), [`E24_START_HERE.md`](E24_START_HERE.md), followed by each stage's corresponding `docs/` methodology guide and result manifest. Stage-specific guides are authoritative for run options and exact output schemas.
 
