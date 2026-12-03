@@ -231,3 +231,23 @@ COMP1805_SensorPlacement/
 
 The diagram is a **conceptual overview**, not a verified exhaustive listing of the current local filesystem.
 
+
+## Research dashboard — React frontend and FastAPI
+
+The optional local dashboard is implemented in [`frontend/`](frontend/) and [`api/`](api/). It provides a graphical topology explorer, controlled GA/BPSO/greedy/random/exact placement runs, archived E16/E19/E23/E24/E25 tables and figures, and explicit research-validity notices. **E01–E25 source code and saved results remain unchanged.** New interactive placements are labelled simulations; they are not historic experimental runs or operational IDS measurements.
+
+To run from this repository root (Git Bash, Windows):
+
+```bash
+# Terminal 1 — Python API (activate your existing environment first)
+source .venv/Scripts/activate
+python -m pip install -r api/requirements.txt
+python -m uvicorn api.main:app --host 127.0.0.1 --port 8000 --reload
+
+# Terminal 2 — React frontend
+cd frontend
+npm install
+npm run dev
+```
+
+Open **http://127.0.0.1:5173/**. For API checks run `python api/check_api.py` from the repository root; for a frontend production build run `cd frontend && npm run build`. Full instructions are in [`frontend/README.md`](frontend/README.md). Node.js 20+ is required. This demo binds its services to localhost and should not be exposed to public traffic without authentication, concurrency limits and deployment hardening.
