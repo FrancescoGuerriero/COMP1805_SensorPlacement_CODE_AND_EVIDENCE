@@ -232,6 +232,21 @@ COMP1805_SensorPlacement/
 The diagram is a **conceptual overview**, not a verified exhaustive listing of the current local filesystem.
 
 
+
+## E26–E28 — Empirical validation research tools (implementation only)
+
+The project now contains **new, separate measurement-analysis scripts**, not new established empirical findings:
+
+- **E26:** [`scripts/run_e26_packet_visibility.py`](scripts/run_e26_packet_visibility.py) compares manifest-predicted visibility against measured exact event-ID UDP packet payloads extracted by TShark from independently acquired per-sensor PCAP files. Requires real captures and independently validated routes.
+- **E27:** [`scripts/run_e27_joint_detection.py`](scripts/run_e27_joint_detection.py) calculates detection metrics by linking E26 observations to ground-truth labels and independently linked IDS alert exports. It cannot establish alert provenance on its own.
+- **E28:** [`scripts/run_e28_empirical_outages.py`](scripts/run_e28_empirical_outages.py) calibrates per-link outage frequencies on externally supplied, UTC-timestamped observed intervals and checks probabilities with a chronological held-out Brier score. Empirical sensor-placement optimisation using those probabilities remains **unimplemented**.
+
+**Status:** None of these stages has a verified, external empirical dataset or legitimate operational result committed. There are no E26–E28 experimental scores to report. Existing E01–E25 archived results are unchanged. Read [`docs/E26_E28_Validation_Implementation.md`](docs/E26_E28_Validation_Implementation.md) for exact inputs, run commands, limitations and test instructions.
+
+```bash
+python -m pytest -q tests/test_e26_e28_validation.py
+```
+
 ## Research dashboard — React frontend and FastAPI
 
 The optional local dashboard is implemented in [`frontend/`](frontend/) and [`api/`](api/). It provides a graphical topology explorer, controlled GA/BPSO/greedy/random/exact placement runs, archived E16/E19/E23/E24/E25 tables and figures, and explicit research-validity notices. **E01–E25 source code and saved results remain unchanged.** New interactive placements are labelled simulations; they are not historic experimental runs or operational IDS measurements.
