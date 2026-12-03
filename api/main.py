@@ -104,7 +104,7 @@ def overview():
             "Local TCP overlay observations do not establish provider-network deployment.",
             "Failure probabilities and disruption events are hypothetical unless separately documented."
         ],
-        "evidence_scope": "E01–E25 saved evidence. E26–E28 are proposed future work."
+        "evidence_scope": "E01–E25 archived evidence. E26–E28 tooling added; independent empirical results pending."
     }
 
 
