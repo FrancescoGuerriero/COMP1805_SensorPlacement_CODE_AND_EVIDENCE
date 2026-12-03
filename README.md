@@ -48,20 +48,34 @@ For the original weighted path-observability model, a placement covers a simulat
 
 ## 3. Data and experimental validity
 
-| Source / component | What it supports | What it does not establish |
-|---|---|---|
-| Internet Topology Zoo graphs | Historical graph connectivity | Historical attacks, actual traffic or sensor visibility |
-| Abilene (`2005_02`) | 11 nodes, 14 undirected links in the supplied derived JSON | Live Abilene deployment |
-| AARNet, GÉANT 2012, GARR 2012 | 19/24, 40/61, 61/75 nodes/edges respectively | Real network attack routes |
-| NSFNET, CANARIE, JANET Backbone (E25) | Additional historically sourced topology cases | Empirically observed attack distribution shifts |
-| Simulated entries, targets, paths and weights | Reproducible graph-coverage optimisation | IDS accuracy or historical attacks |
-| CIC-IDS2017 original labelled flow CSVs | Separate empirical classification experiments | A validated mapping of real flows onto Topology Zoo sensor locations |
-| E13/E16 localhost TCP overlay | Locally measured receipt/alert behaviour under emulation | Packet replay or physical provider-network deployment |
-| Simulated outages and event probabilities (E20–E25) | Stress, uncertainty and sensitivity analysis | Measured real-world failure frequencies |
+The current results support **controlled optimisation under stated modelling assumptions**. The third column specifies the additional evidence needed to assess operational validity; these validations have **not** been completed.
 
-The project distinguishes simulated attack-path coverage, local emulated flow visibility and IDS detection metrics. None should be substituted for another. Real provider-network deployment validation remains unverified.
+| Source / component | Current evidence | Outstanding validation required |
+|---|---|---|
+| Internet Topology Zoo graphs | Historically sourced network connectivity | Observed traffic, routing information and measured sensor visibility |
+| Abilene (`2005_02`) | An 11-node, 14-undirected-link derived graph used as a small optimisation benchmark | Packet-level monitoring in a representative emulated network; this would not itself demonstrate live Abilene deployment |
+| AARNet, GÉANT 2012, GARR 2012 | Larger-topology graph-optimisation comparisons (19/24, 40/61 and 61/75 nodes/edges respectively) | Measured packet or flow visibility on realistically routed traffic |
+| NSFNET, CANARIE, JANET Backbone (E25) | Generalisation across additional historically sourced topology structures | Independent, observed traffic conditions and measured changes in attack distributions |
+| Simulated entries, targets, paths and weights | Reproducible simulated graph-coverage objectives | Comparisons against independently observed attacks and deployment conditions; direct IDS evaluation |
+| CIC-IDS2017 original labelled flow CSVs | Separate empirical intrusion-classification experiments | Validated flow-to-route and flow-to-sensor mapping; the CSVs alone do not establish this |
+| E13/E16 localhost TCP overlay | Locally measured relay receipt/alert behaviour under emulation | Packet-level replay and independently tested network deployment behaviour |
+| Simulated outages and event probabilities (E20–E25) | Stress, uncertainty and sensitivity analyses under assumptions | Calibration and hold-out testing against independently documented failure events and probabilities |
+
+**Interpretation boundary:** Simulated attack-path coverage, observed localhost relay visibility and empirical IDS classification scores measure distinct outcomes. A sensor observing a route does not mean the IDS detects the attack. Emulation can help test some deployment mechanisms but cannot, by itself, establish real provider-network performance.
 
 Data provenance: see [`ATTRIBUTION.md`](ATTRIBUTION.md), the [Internet Topology Zoo repository](https://github.com/mroughan/InternetTopologyZoo) and Knight *et al.* (2011), [*The Internet Topology Zoo*](https://doi.org/10.1109/JSAC.2011.111002).
+
+### Proposed follow-up validation (not implemented)
+
+These are **research proposals only**, not E26–E28 experiments already run or included in the E01–E25 validation totals:
+
+| Proposed stage | Research question and approach | Evidence needed |
+|---|---|---|
+| **E26 — Packet-level placement validation** | Reproduce selected historical graph structures within a controlled network emulator (e.g. Mininet); route labelled benign/attack traffic past sensor placements obtained by GA, BPSO and greedy search | Packet captures, ground-truth paths, observed-versus-predicted flow coverage, equal-budget algorithm comparisons |
+| **E27 — Joint placement and IDS validation** | Feed traffic visible at selected sensors into a real IDS and compare detection precision, recall, F1 and false-positive rates across placements | Independent attack labels, matched traffic and detector settings, packet-level sensor-to-alert traceability |
+| **E28 — Empirical disruption/generalisation study** | Where licensed, appropriate operational data are available, estimate disruption frequencies from training observations and test nominal, minimax and robust placements on held-out failures | Documented outage provenance, time-separated held-out events, calibration diagnostics and uncertainty intervals |
+
+**Feasibility and caveats:** E26/E27 require new software implementation and validation. E28 depends on obtaining independent operational evidence and may not be feasible with public topology graphs alone. Neither extending the simulation nor adding hypothetical probabilities can establish historical attack paths, actual outage frequencies or operational IDS effectiveness. The accepted project evidence currently ends at **E25**.
 
 ## 4. Set up on Windows 11 / VS Code / Git Bash
 
