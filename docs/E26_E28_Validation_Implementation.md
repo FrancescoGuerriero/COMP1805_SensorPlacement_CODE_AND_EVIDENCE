@@ -30,7 +30,28 @@ python scripts/run_e26_packet_visibility.py \
 
 **Outputs:** `observations.csv` (one row per ground-truth probe, predicted vs captured visibility, sensor IDs and unexpected sensor observations) and `manifest.json` (input SHA-256s, agreement and limitations). A packet observed at an unexpected sensor is counted for review; high agreement alone **does not** prove route authenticity. Do not describe these as real Abilene observations unless sourced from that network.
 
-**Capture protocol still to perform:** Create an isolated, permissioned topology testbed in Mininet/Linux network namespaces; map each topology edge to a virtual link; document actual routing commands and addresses; send the recorded UDP event ID probes; capture PCAPs at the selected interfaces; verify original route against packet-capture/interface evidence. The script **does not automatically create** this topology or send packets. Without those independent steps, E26 is only a measurement-analysis implementation.
+**Optional local Linux capture harness (implemented, not independently run):** `scripts/run_e26_linux_packet_lab.py` creates one Linux network namespace per graph node, veth links for graph edges, explicit routes along a requested path and PCAP files for nominated sensor nodes. It sends **benign** UDP event-ID probes only, and deletes its namespaces on exit. **Requires an isolated Linux VM or compatible WSL2 setup with root, iproute2, procps (`sysctl`), tcpdump, Python and sufficient namespace/veth support. Do not run on a production network or host.**
+
+For the 11-node Abilene derived graph, a sample graph path is 0→1→10→9. Run from the project root **inside Linux** (not native Windows Git Bash):
+
+```bash
+sudo python3 scripts/run_e26_linux_packet_lab.py \
+  --topology data/topologies/Abilene_derived.json \
+  --path 0,1,10,9 --sensors 1,7 --events 8 \
+  --output /tmp/comp1805-e26-lab
+```
+
+The generated `events.csv`, `sensor_1.pcap`, `sensor_7.pcap`, and `capture_provenance.json` can then be analysed by E26:
+
+```bash
+python3 scripts/run_e26_packet_visibility.py \
+  --events /tmp/comp1805-e26-lab/events.csv \
+  --capture 1=/tmp/comp1805-e26-lab/sensor_1.pcap \
+  --capture 7=/tmp/comp1805-e26-lab/sensor_7.pcap \
+  --output /tmp/comp1805-e26-analysis
+```
+
+**Validation obligations:** Check `ip route get` within namespaces and independently inspect PCAP frames; verify probe receipt, capture interfaces, possible duplicate frames from `-i any`, and actual TCP/UDP delivery path. A generated route manifest is an intended route, not independent proof of traversal. This harness produces **benign probes, not real attacks**; E27 still requires separately sourced controlled attack and benign trials, detector output and an independently validated alert-to-event mapping. The network namespace harness is a newly added *untested* experimental tool; its successful operation must be established on the target Linux environment before citing measurements.
 
 ## E27 — Sensor observation versus detection
 
